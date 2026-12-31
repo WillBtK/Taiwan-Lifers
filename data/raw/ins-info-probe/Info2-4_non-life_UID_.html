@@ -1,0 +1,672 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head id="ctl00_Head1"><title>
+	保險業公開資訊觀測站 - 保險資訊公開查詢 > 單一查詢 > 權益變動表
+</title><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link href="/assets/img/favicon.ico" rel="shortcut icon" type="image/x-icon" /><link href="/assets/css/bootstrap-3.3.6.min.css" rel="stylesheet" /><link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick.css" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick-theme.css" /><link href="/assets/css/main.css?v1.1" rel="stylesheet" />
+    <script type="text/javascript">
+
+        var _gaq = _gaq || [];
+        _gaq.push(['_setAccount', 'UA-27907866-1']);
+        _gaq.push(['_trackPageview']);
+
+        (function () {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+
+</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-119881418-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-119881418-1');
+</script>
+
+    
+</head>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+ 
+<script language=javascript >
+
+
+    function prep() {
+        //alert('go back');
+        history.go(-1);
+        //window.location.href = "default.aspx"
+    }
+    //-------------------
+    //      有問題
+    //-------------------
+    function postData(url) {
+        document.forms[0].action = url;
+        document.forms[0].submit();
+    }
+
+    function sendURL(url) {
+        window.location = url;
+    }
+
+    function setInsuType(type) {
+        var idx = 0;
+        if (type == "A")
+            idx = 0;
+        else if (type == "產險")
+            idx = 1;
+        else if (type == "壽險")
+            idx = 2;
+
+        //document.getElementById("insurancetype").selectedIndex = idx;
+        document.getElementById('insurancetype').options(idx).selected = true;
+    }
+
+</script>
+
+<body>
+<noscript><div style="z-index: 99999;color: black;background: #fff;right: 0;top: 0;width:100%;padding: 10px;">您的瀏覽器不支援JavaScript語法，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript功能</div></noscript>
+    <form name="aspnetForm" method="post" action="Info2-4.aspx?UID=03557115" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="FDCD187E" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+</div>
+    <a href="#C" id="gotocenter" title="跳到主要內容" tabindex="1" class="sr-only sr-only-focusable">跳到主要內容</a>
+
+    <div class="app">
+        <!--最外層包裝 開始 -->
+        <!-- HEADER -->
+        <header class="home">
+            <div class="container">
+                <div class="header-wrapper">
+                    <div class="row">
+                        <div class="col-md-3 col-xs-8 logo">
+                            <a href="/index.aspx">
+                                <h1>
+                                    <img src="/assets/img/logo.gif" alt="保險業公開資訊網站" /></h1>
+                            </a>
+                        </div>
+
+                        <div class="col-md-9 col-xs-4">
+                            <div class="menu-mobile">
+                                <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" target="_blank">
+								搜尋
+                                    <img src="assets/img/search-icon.svg" alt="搜尋" /><span style="display:none">Search</span>
+                                </a>
+
+                                <a href="#" onclick="openMobileMenu()" title="選單">
+                                    選單
+                                </a>
+                            </div>
+
+                            <ul class="top-nav">
+                                <li>
+                                    <a href="#U" accesskey="U" name="U" title="上方區塊" class="accesskey">:::</a>
+                                    <a href="/index.aspx">
+                                        <img src="/assets/img/nav01.svg" width="20" alt="" />
+                                        回首頁
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/customer/sitemap.html">
+                                        <img src="/assets/img/nav02.svg" width="20" alt="" />
+                                        網站導覽
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)">
+                                        <img src="/assets/img/nav03.svg" width="20" alt="" />
+                                        常見問題
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)">
+                                        <img src="/assets/img/nav04.svg" width="20" alt="" />
+                                        意見信箱
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/FSC/sales/login.aspx">
+                                        <img src="/assets/img/nav05.svg" width="20" alt="" />
+                                        業者登入
+                                    </a>
+                                </li>
+
+                                <li class="last">
+                                    <a href="javascript:;" class="font-sm">
+                                        <span>小</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-md">
+                                        <span>中</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-lg">
+                                        <span>大</span>
+                                    </a>
+                                    <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" title="搜尋(另開視窗)" target="_blank" class="search">
+                                        <i class="fa fa-search">
+                                        </i>搜尋
+                                    </a>
+                                    <!--
+                                    <form id="cse-search-box" target="_blank" action="https://www.google.com/cse"  rel="noopener noreferrer">
+                                    <span class="search">全文檢索
+                              
+                                            <input type="text" name="q" id="textfield" />
+                                            <input type="image" src="images/srch.gif" width="17" height="18" style="float:inherit" alt="搜尋" />
+                                            <input type="hidden" value="008155887231287897481:ghdoakum-vk" name="cx" />
+                                
+                                    </span>
+                                    </form>
+                                    -->
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- LEFT SIDEBAR -->
+        <div class="left-sidebar text-center">
+            <a href="/customer/accountquery.aspx">
+                <div class="wrap-option">
+                    <div class="img-01">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>統計查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="http://insprod.tii.org.tw/database/insurance/index.asp" target="_blank" title="財團法人保險事業發展中心保險商品查詢(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-02">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>財團法人保險事業發展中心 保險商品查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0" target="_blank" title="政策法規資訊(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-03">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>政策法規資訊</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://rm.ib.gov.tw/Pages/index.aspx" target="_blank" title="教育宣導(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-04">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>教育宣導</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+        </div>
+
+        <section class="slick-banner  page">
+            <div class="wrapper" style="background: url('/assets/img/banner.jpg') no-repeat center center"></div>
+        </section>
+
+        <!-- MOBILE MENU -->
+        <div class="overlay-menu hide">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeMobileMenu()">&times;
+            </a>
+
+            <div class="overlay-content">
+                <!-- <div class="icon text-left">
+                <a href="">網站導覽</a> | <a href="">EN</a> |
+                <a href=""><i class="fa fa-search"></i></a>
+              </div>
+
+              <div class="icon text-left">
+                <a href="">常見問答</a> | <a href="">雙語詞彙</a>
+              </div> -->
+
+                <div class="mobile-nav text-left">
+                    <ul>
+                        <li><a href="/index.aspx"" class="overlink">回首頁</a></li>
+                        <li><a href="/customer/sitemap.html" class="overlink">網站導覽</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)" class="overlink">常見問題</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)" class="overlink">意見信箱</a></li>
+                        <li><a href="/FSC/sales/login.aspx" class="overlink">業者登入</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- END OF HEADER -->
+
+       <!-- <div id="MENU">
+            <ul>
+                <li class="c"><a href="announceinfo.aspx"> 
+                    保險業資訊公開</a>  </li>
+                <li><a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0">
+                    政策法規資訊</a></li>
+                <li><a href="https://rm.ib.gov.tw/Pages/index.aspx">
+                    教育宣導</a></li>
+                    <li><a href="accountquery.aspx">
+                    統計查詢</a></li>
+                <li><a href="http://insprod.tii.org.tw/database/insurance/index.asp">
+                    財團法人保險事業發展中心保險商品查詢</a></li>
+            </ul>
+        </div>-->
+
+        <section class="page">
+            <div class="bg-gradient">
+                <div class="container">
+                
+                <div class="row">
+                    <div class="col-md-2 bg-gradient-yellow"></div>
+
+                    <div class="col-md-10 detail">
+                        <a href="#C" accesskey="C" name="C" class="accesskey-content02" title="中央內容區塊">:::</a>
+                                    
+                            <!--內容 開始-->
+                            
+
+
+    <div class="row text-left breadcrumbs">
+        <div class="col-md-12">
+            <a id="ctl00_MainContent_HyperLink2" href="../index.aspx">首頁</a>
+            /
+            <a id="ctl00_MainContent_HyperLink3" href="announceinfo.aspx">保險資訊公開查詢</a>
+            /
+            <a id="ctl00_MainContent_HyperLink1" href="announceinfo.aspx">單一查詢</a>
+            / 
+            <a id="A2" href="property.aspx?UID=03557115">臺灣產物保險股份有限公司</a>
+            
+                        / 權益變動表
+        </div>
+    </div>
+
+    <div class="row page-title">
+        <div class="col-md-12">
+            <h2><span id="ctl00_MainContent_lbCompanyName">臺灣產物保險股份有限公司</span>
+            - 資訊公開說明文件</h2>
+        </div>
+    </div>
+
+    <div class="row content">
+        <div class="col-md-12">財務狀況 - 權益變動表</div>
+    </div>
+
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="">
+        <tr>
+            <td valign="top" class="contentbg">
+                <div id="contentbox">
+                    <div id="form_date">
+                        <span id="ctl00_MainContent_lblQyDate">資料日期：中華民國115年8月</span></br>單位：新臺幣仟元
+                    </div>
+
+                    <div id="ctl00_MainContent_Panel1">
+	
+
+                        <div class="title">
+                            依國際會計準則(IFRSs)編製之權益變動表(自民國107年第1季起適用)      
+                        </div>
+
+                        <div>
+		<table class="table table-bordered" cellspacing="1" summary="權益變動表" border="0" id="ctl00_MainContent_GridView3" style="width:100%;">
+			<tr class="info">
+				<th scope="col" style="width:5%;">列號</th><th scope="col" style="width:35%;">項目</th><th scope="col">115年度第2季金額</th><th scope="col">114年度金額</th><th scope="col">113年度金額</th><th scope="col">112年度金額</th>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        1
+                                    </td><td>
+                                        股本
+                                    </td><td align="right" style="width:15%;">2,535,403</td><td align="right" style="width:15%;">2,535,403</td><td align="right" style="width:15%;">3,622,004</td><td align="right" style="width:15%;">3,622,004</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        2
+                                    </td><td>
+                                          期初餘額
+                                    </td><td align="right" style="width:15%;">2,535,403</td><td align="right" style="width:15%;">3,622,004</td><td align="right" style="width:15%;">3,622,004</td><td align="right" style="width:15%;">3,622,004</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        3
+                                    </td><td>
+                                            股票股利
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        4
+                                    </td><td>
+                                            現金增資
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        5
+                                    </td><td>
+                                            其他
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">-1,086,601</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        6
+                                    </td><td>
+                                            期末餘額
+                                    </td><td align="right" style="width:15%;">2,535,403</td><td align="right" style="width:15%;">2,535,403</td><td align="right" style="width:15%;">3,622,004</td><td align="right" style="width:15%;">3,622,004</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        7
+                                    </td><td>
+                                        資本公積
+                                    </td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,962</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        8
+                                    </td><td>
+                                          期初餘額
+                                    </td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,962</td><td align="right" style="width:15%;">98,962</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        9
+                                    </td><td>
+                                            現金增資
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        10
+                                    </td><td>
+                                            其他
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">2</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        11
+                                    </td><td>
+                                          期末餘額
+                                    </td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,964</td><td align="right" style="width:15%;">98,962</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        12
+                                    </td><td>
+                                        法定盈餘公積
+                                    </td><td align="right" style="width:15%;">3,566,712</td><td align="right" style="width:15%;">3,281,132</td><td align="right" style="width:15%;">3,019,164</td><td align="right" style="width:15%;">2,804,352</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        13
+                                    </td><td>
+                                          期初餘額
+                                    </td><td align="right" style="width:15%;">3,281,132</td><td align="right" style="width:15%;">3,019,164</td><td align="right" style="width:15%;">2,804,352</td><td align="right" style="width:15%;">2,632,619</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        14
+                                    </td><td>
+                                            提列法定盈餘公積
+                                    </td><td align="right" style="width:15%;">285,580</td><td align="right" style="width:15%;">261,968</td><td align="right" style="width:15%;">214,812</td><td align="right" style="width:15%;">171,733</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        15
+                                    </td><td>
+                                            法定盈餘公積彌補虧損
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        16
+                                    </td><td>
+                                            其他
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        17
+                                    </td><td>
+                                          期末餘額
+                                    </td><td align="right" style="width:15%;">3,566,712</td><td align="right" style="width:15%;">3,281,132</td><td align="right" style="width:15%;">3,019,164</td><td align="right" style="width:15%;">2,804,352</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        18
+                                    </td><td>
+                                        特別盈餘公積
+                                    </td><td align="right" style="width:15%;">3,942,391</td><td align="right" style="width:15%;">3,963,813</td><td align="right" style="width:15%;">3,582,899</td><td align="right" style="width:15%;">3,358,709</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        19
+                                    </td><td>
+                                          期初餘額
+                                    </td><td align="right" style="width:15%;">3,963,813</td><td align="right" style="width:15%;">3,582,899</td><td align="right" style="width:15%;">3,358,709</td><td align="right" style="width:15%;">3,055,579</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        20
+                                    </td><td>
+                                            提列特別盈餘公積
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        21
+                                    </td><td>
+                                            特別盈餘公積彌補虧損
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        22
+                                    </td><td>
+                                            其他
+                                    </td><td align="right" style="width:15%;">-21,422</td><td align="right" style="width:15%;">380,914</td><td align="right" style="width:15%;">224,190</td><td align="right" style="width:15%;">303,130</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        23
+                                    </td><td>
+                                          期末餘額
+                                    </td><td align="right" style="width:15%;">3,942,391</td><td align="right" style="width:15%;">3,963,813</td><td align="right" style="width:15%;">3,582,899</td><td align="right" style="width:15%;">3,358,709</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        24
+                                    </td><td>
+                                        未分配盈餘(待彌補虧損)
+                                    </td><td align="right" style="width:15%;">1,260,902</td><td align="right" style="width:15%;">1,486,015</td><td align="right" style="width:15%;">1,425,398</td><td align="right" style="width:15%;">1,025,420</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        25
+                                    </td><td>
+                                          期初餘額
+                                    </td><td align="right" style="width:15%;">2,030,072</td><td align="right" style="width:15%;">1,425,398</td><td align="right" style="width:15%;">1,025,420</td><td align="right" style="width:15%;">788,424</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        26
+                                    </td><td>
+                                            本期淨(損)利
+                                    </td><td align="right" style="width:15%;">844,371</td><td align="right" style="width:15%;">1,242,577</td><td align="right" style="width:15%;">1,162,329</td><td align="right" style="width:15%;">978,269</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        27
+                                    </td><td>
+                                            提列法定盈餘公積
+                                    </td><td align="right" style="width:15%;">-285,580</td><td align="right" style="width:15%;">-261,968</td><td align="right" style="width:15%;">-214,812</td><td align="right" style="width:15%;">-171,733</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        28
+                                    </td><td>
+                                            提列特別盈餘公積
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        29
+                                    </td><td>
+                                            盈餘分配
+                                    </td><td align="right" style="width:15%;">-887,391</td><td align="right" style="width:15%;">-724,401</td><td align="right" style="width:15%;">-470,861</td><td align="right" style="width:15%;">-362,201</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        30
+                                    </td><td>
+                                            彌補虧損
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        31
+                                    </td><td>
+                                            特別準備淨變動
+                                    </td><td align="right" style="width:15%;">21,422</td><td align="right" style="width:15%;">-364,039</td><td align="right" style="width:15%;">-214,632</td><td align="right" style="width:15%;">-296,104</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        32
+                                    </td><td>
+                                            處分透過其他綜合損益按公允價值衡量之權益工具
+                                    </td><td align="right" style="width:15%;">82,065</td><td align="right" style="width:15%;">188,518</td><td align="right" style="width:15%;">145,981</td><td align="right" style="width:15%;">97,826</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        33
+                                    </td><td>
+                                            其他
+                                    </td><td align="right" style="width:15%;">-544,057</td><td align="right" style="width:15%;">-20,070</td><td align="right" style="width:15%;">-8,027</td><td align="right" style="width:15%;">-9,061</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        34
+                                    </td><td>
+                                          期末餘額
+                                    </td><td align="right" style="width:15%;">1,260,902</td><td align="right" style="width:15%;">1,486,015</td><td align="right" style="width:15%;">1,425,398</td><td align="right" style="width:15%;">1,025,420</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        35
+                                    </td><td>
+                                        其他權益
+                                    </td><td align="right" style="width:15%;">697,846</td><td align="right" style="width:15%;">475,591</td><td align="right" style="width:15%;">523,618</td><td align="right" style="width:15%;">280,309</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        36
+                                    </td><td>
+                                        庫藏股票
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        37
+                                    </td><td>
+                                        非控制權益
+                                    </td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td><td align="right" style="width:15%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        38
+                                    </td><td>
+                                        期末權益總額
+                                    </td><td align="right" style="width:15%;">12,102,218</td><td align="right" style="width:15%;">11,840,918</td><td align="right" style="width:15%;">12,272,047</td><td align="right" style="width:15%;">11,189,756</td>
+			</tr>
+		</table>
+	</div>
+
+                        <div class="memo">
+                            <span id="ctl00_MainContent_Label1" class="info2"></span>
+                            <span id="ctl00_MainContent_Label2" class="info2"></span>
+                            <span id="ctl00_MainContent_Label3" class="info2"></span>
+                            <span id="ctl00_MainContent_Label4" class="info2"></span>
+                            <p>
+                                <br>
+                                <span class="brown">※附註：</span><br />
+                                保險業財務報告編製係依據「保險業財務報告編製準則」第7條編製合併財務報告，若無子公司者則編製個別財務報告。
+                            </p>
+                        </div>
+
+
+                        
+                      
+
+                      
+                    
+</div>
+
+                    
+
+                    
+                </div>
+            </td>
+        </tr>
+    </table>
+
+                           
+                    </div>
+                </div>
+                </div>
+
+                <div class="row text-center">
+                <img src="/assets/img/bg-city.png" width="100%" class="bg-city" alt="" />
+                </div>
+            </div>
+        </section>
+
+
+        <section class="link">
+            <div class="row text-center">
+                <div class="col-md-4 col-xs-6">
+                    <a href="openData.aspx">資料開放宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="Information.aspx">資訊安全政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="privacy.aspx">隱私權政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="#" class="hide">無障礙聲明</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <p>
+                            金融監督管理委員會保險局 版權所有
+                            <br />
+                            220232 新北市板橋區縣民大道二段7號17樓
+                            <span>電話:(02)8968-0899</span> <span>傳真:(02)8969-1300</span><br />
+                            紐約辦事處：1 E.42 Street, 13F, New York, NY 10017, U.S.A. Tel:(1-212) 317-7326
+                            <br />
+                            倫敦辦事處：46-48 Grosvenor Gardens London SW1W 0EB,UK Tel:(44-20)7628-1501
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <p class="border">
+                            歡迎連結使用金融監督管理委員會網站資料。引用時，請註明資料來源，請確保資料之完整性， 不得任意增刪，亦不得作為商業使用。
+                        </p>
+                    </div>
+
+                    <div class="col-md-3 text-center">
+                        <a href="https://www.gov.tw/" target="_blank" title="我的e政府(另開視窗)"><img src="/assets/img/gov.png" alt="我的e政府" /></a>
+                        <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20230913102307" target="_blank" title="無障礙網站(另開視窗)"><img src="../assets/img/standard.jpg" alt="通過A檢測等級無障礙網頁檢測" /></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <!--最外層包裝  END-->
+    </form>
+
+
+
+         
+
+                
+
+
+
+
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="Scripts/bootstrap.min.js" ></script>
+    <script type="text/javascript" src="/assets/js/slick/slick/slick.js"></script>
+
+    <script src="/assets/js/main.js?v1.1"></script>
+</body>
+</html>

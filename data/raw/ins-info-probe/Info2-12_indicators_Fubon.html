@@ -1,0 +1,921 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head id="ctl00_Head1"><title>
+	保險業公開資訊觀測站 - 保險資訊公開查詢 > 單一查詢 > 各項財務業務指標
+</title><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link href="/assets/img/favicon.ico" rel="shortcut icon" type="image/x-icon" /><link href="/assets/css/bootstrap-3.3.6.min.css" rel="stylesheet" /><link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick.css" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick-theme.css" /><link href="/assets/css/main.css?v1.1" rel="stylesheet" />
+    <script type="text/javascript">
+
+        var _gaq = _gaq || [];
+        _gaq.push(['_setAccount', 'UA-27907866-1']);
+        _gaq.push(['_trackPageview']);
+
+        (function () {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+
+</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-119881418-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-119881418-1');
+</script>
+
+    
+</head>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+ 
+<script language=javascript >
+
+
+    function prep() {
+        //alert('go back');
+        history.go(-1);
+        //window.location.href = "default.aspx"
+    }
+    //-------------------
+    //      有問題
+    //-------------------
+    function postData(url) {
+        document.forms[0].action = url;
+        document.forms[0].submit();
+    }
+
+    function sendURL(url) {
+        window.location = url;
+    }
+
+    function setInsuType(type) {
+        var idx = 0;
+        if (type == "A")
+            idx = 0;
+        else if (type == "產險")
+            idx = 1;
+        else if (type == "壽險")
+            idx = 2;
+
+        //document.getElementById("insurancetype").selectedIndex = idx;
+        document.getElementById('insurancetype').options(idx).selected = true;
+    }
+
+</script>
+
+<body>
+<noscript><div style="z-index: 99999;color: black;background: #fff;right: 0;top: 0;width:100%;padding: 10px;">您的瀏覽器不支援JavaScript語法，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript功能</div></noscript>
+    <form name="aspnetForm" method="post" action="Info2-12.aspx?UID=27935073" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="+AK/XdhjjHv3Tgxk2YoFEeXORptRHrF9xiknWSLID5E06cKQi2AGMSSp838LZws4AJtuobihyAOrJXTi4AqdRGewoUMOa89Btz99kbvgAfm+vP86r0X6DYhTJujKAyOKsXJE4tlFWoEAdQFrlzhmiadiwU6GuMY7DmeNkTneolerNeopQI7mO3F/ifvpcpt01Rv3/Apr5xzPn3hWarXAl1/Gozg1k06sYRY0Ue/R9fJHfUX5r7hSKTAevWDNXwFuEeWqckrOoQ7NpR26wkLfhv5UjamyjgFOsRgLhr9OyL/6aj+GpcpIw6DntzgGrVtBOL+htlBOwGcFOkE4yXagYxIWshuwFA7tcX4VXYg6PZdzZPIPq5100lBkDGesuT8ItI5C+JodIK4KBZk+XPObHfWGIz3Mk3DxK03Oz+4yYusuAd6XQ77cOhN5DXfhLUaQbJfsYW2HuTMm+mK9wmX7dLWDh+KS1Esj2cOgLTl3qYi09LPw+bqMESD+Xl80Sfi1IwIUxMY//lhI4ZbPjsyyjK2skQo6GjRFMBqoK/B7B3hD6LW4bT4QRSGTZy+b6wNQP1Qc+C6JyQoPyFHRxLl3UZdSzrQ8/cxr821K73TMz5bP5DnNQOotWUWNR3Le3n+ZTSn51hPf0nZscchSbWLMEI7T4grO2HolMjmp0UByD4XfNqng2wZ3on/c/Rrp5uRwT7ZM0un3ECL5e567eKLPyw2SdE/IbB7qvFPZ2bodyWRIfKfPfB9V2NaHOgdbsqi5rnr3io5DuPR3v9Frv9iMsFZbEu4CbjAqB6vI5SbCmlGaBxdi6bhe7Zw5wsafHN0IgY1a85HUjtAEAs3XjSXNULQGBzun8L1ORqomyb1GNrNDWq/qS7Z4TXUtIaZnD0SQ9cXp7bbyIkzXoLW7QpmUbw10yNuIGYXIyyZc3+IoCfBsdegBUbhf4q2KVCYCLM0NMH5JgH7qyM4pJNL5yVobEtuFiYn/KC1YmCNa2/GBqme/kDThO4cudOrMZAf/op9sPSzvUOvuAli8SgbH+dWxPlVUSJdDZgQ51Do/nvK240Yp0UiF1+uvwcRFm+U3szwMuxGIqu37+6EHPR2do3SPjjXvu5yh3yITH9CoNDAb+FtazraJUsicLy8Fws2nVPv7E6doTLqcplYHPPC9YSdWIlGdZPxYxG1jCPJTOyi7BbF9QHEVJr+Yl4qdMNIWLVABIR6HafSOrlAl9XXZYOhQPdzj8AppR/nrH8ySH9naSbP6wWctnKcf6Mki+oGmBURR0tgW7jT7iOch5IUEorJGB63a8RSZGMXni7H3ZzlZpedmxh0omtQgYzPzLqRjYlNQQUMZ5Xeh46S0MBsgZblgvGzF+gA0XuEH76tmZE3VDD38vBMblngPFV+aXd2L5XsyVMooHE+StrLQtE602E/lqh9UnLroYog1+RLqDHXiffdsr1O/gRfWH/Ec3EnvsXq8zTxa/rPGJXm30+hMEbHApSxorUD9wLF27+X8y1l02r9e0Ni4SzetQC6OItdIY0WIKltGRlamWNVhtAE1G1VZCjXpXWYzDrqKBeeOOIoliG2Fw8Hlt+TmYv0M6aD6Uksm86drnkXx24sCSGZS4MdTSzTmjOj621CUdBrzALoQXaQ/8FJZQF1P/MjJzTXClrcZ4lkoque8iR5NKWOxV4O+ft6kiMFU8v6ZdQyv6wTGO6OZJ3yANgwTZQSSECqg79WVrAHMgBj+fHVsK9oxG9pjlyvYUHcoujHJxx8bhL5Y1t2k6hjz56TXJ9QYB9QHr2HhingZZMNQZqn0hphibBNSnRktIeNGIO7HX74ghJ2+l5GOskfL5wbyREmYmJbak5TD4weEWQ/l/NIeERPUUrsDxzCwBxcv3k2Pj5g7VCjKrnYt49v12QeLoT1rpWjZn/M6n4+lDe3OCDBvvMS61Ghe3G2StG+hH1zI+J9XHJwQd8Bg5ctVSp4RkmbFuHqfinGpatogWujfvD8Ec0FBxlpiZaysFKMhNSoX8z/+fwh5L6mIHt+4N8DhA9+xNUlQ5WgzcxFfKyugwTb3dhQQKHWcFwd4gkK1kXWaAWMnb60fv5UXqPuGrJSQWYPhV517BgiRhzMLIuxzDVW+dIfLeAe7i619OltYjUyHzOvztPq34p1J5vJld86oHhC/jMJESaX6v66WIT251hy+kdv1jFV4vaXsERscOwcjKAY56oS9vuk8rAQpgyUccNVQtN8elTX7UZ1iFoXxP4S6kALH61lVueZcMNrM3wEVxiaMZERFOy1ltDEH2Wq1Q4sabEpBU3kV/FhuP72iEua9jC4zVPAM51PjyOqScfr81yV+KZ8i4S0pX3Enmo8bwaY2FhoOaowhJc5Tg1ucVqMz9edl+7CNjAbbS6MQzg4x1X0j8N3Q9cldWxjMK8FAAa9WrFSkYJ+/or4UB/YQ7ljff7pNWkHFaQjccF4Ybi9IRFO17KKe+eR5h7Hsrnyrn4Brz9rpDb6i5u5+qYKLhTTMPNeBOS807XYVNsEvQqeOuBLhMNmOMc3JRdqIv0vD/WM/rIf8DBsrhb5rpOkyngei8Q4SvgPP7cREJWY1Y/+5H5stfudOJcz5M97TQQgJg56O4FxWWn6m7Na8HqACyVXJvtYbhY5c/zoWg4t6wNu2LrkCKiG1m7o8Ckw3taFnDTuL4LlOeJytPmONFdNyH4efFlErvh726k1e0lTjUcNe7FfjNDX5XdqweApDyzgCj3MzTzIIGIFqhvhUIPMtWzc8Dju9K3M2c73/nFrls0r4AY2zaDIo/cKEjPyr2bv8HvnZgbn8KcPLtUSyxA2mNufi1EfAgkg0KpREUXmLLEsTlb10keq1Arc32J60TYdTC+qI9RyOhMfcDc8oPxkc3soWVPXH8TC2BmB+6aaajwb43rrcK0lBIELTGHIoeiimz0dGxdynnvccVJRB9cWcfyA6x8wk0KdyvdQ2UHl+M9tKjEz+M0WkcuF0vysNiWhCcHxSRySWQi3hivz/+HupbHB5FAmnJLDgEYu1tCiEa46V7rKG/wzhCbf07htu0hoYqdrNzXVgBnJB/kxe4Rs76B7JKgAytFLIirbqoDy+vdnaUx6X2KmeRN0y5BZPYvckMcVau8ro2j0ILHefglNp+8GikUMB4JH/vRdKQl8HXnERwZbpBQ3PWqLJxgJefu8mHlXLpktZAE6ZCGlEbIx2b7sxBFmyo0ltA51N3ww3TbfEfhigwHZDx18Ok1i6ZbkIjvr8gRj+5TLgt/O2sMJ0VBqan8c8wBRBDmYbPNBbHrblZf/aS7RWpK5Iwp4iMuLgDp3ONN4rzkRaG6oQfmMk4kPaj6+pJMJdf12yxOeoBT3II3ebCJAFGZuFNpJUQ4kXA1xXtfPvP/SisXVt/EWe57o1EKRmTY95gAvTNek0VkWVD9VocPArHeQtdVa60/MNnA/vuZqgu2ec765D2/4wvc/gp8+gERX6H6PgJSr2w4nYFDgNLb4qWExc+c6N0EdvY60EdOHUIz7yWiHa1F6ee4Ky6jv+b6MKA++6XXulq3lQa6uTi2c9Dhw+PoaGBJFrBaZ8MIvWM5NpScjI6YSlQWZLQpRbYtsZTfXogA8bD3cKD/hbBHeNDdSXUSd9AaHAlDX2CWbs7noD8mfTHbl01d0GDlahrnOdF5+shZjuRZlNwSoccVotRvmYK0YgZwO6TI2Wf66VU2qgjE9x4CRTg0GZhbeLSv4KC8p9Dp1zLmeo05vcjMwxJkqBCT88+h5r8rxBO4YRmhp9w9Weq24MAjWC1FtQUe1T+/KMO8n0EVMYJB3Rdxg/zmB17Z+K40krglX5sDEWKClK0NRHj9jGPku9tcA3YU43YXVhkzFVp0GXngCk0AcsxJ+YubvYzedVsBqJ6h8TiTVbF6VmjQLiiT0TdLHSZokih6Bz6UWn8u97rGOKw7l5MvQxhJEJ+CLl6pmluRA/M36ju9NSCjoCUOEWCU4ppdGBlll/F3l84W4ouMGvhKeak3gG8KBFKyXwA8p1uV1yD0aKAKuYJASkR7FMXsApaf13PmYmSh4ERZOIUPB1GTcN8Mro7c1bMrGQHnuBT+54f82h6r2+tI/oUonGUBhio4o4WkDGIMrcbseayn/JCe1BH01BeuYg8b2kZpJRa2Mh2TchmSgUCZWJJzYhlz2hGgLuQS6NSsIfCGI2oH1LGu6a4sn+boWJTorKKkOyliDhwpzetPrvDOiAeOUgA47sAAowMXs9UKpvqJ2OyCx0yo4XwJ/P75xvfP0ae6Ja/agAPI1WWVaK954IO8Zrw63gC+DcpbFaPHpf0JuARr6lXj4JukYweRyq1lHORiUPAMPgOhCrOauY/JrvBRngGdDsA6rzlbb5DVGTV/x/yoLWWcqtkI3SaHhL9wHn1xQL+JpBoqWqZ7aLKwV/zxWLCQM6PB7QjcMomWLiTf8w+hA+IXykx0bOacx2RM+gH+lGdQHEmtEDQ9QR3al4G4ckxCMr7Lr9ABPLf/5YXZxd7NhBGQkT8ttNjl49mwjfWINpSa38/T7vp/DyciGzHjZMUxWKx84i1dBTFWhKUzQe4HgUeLI4K4gwtPmM5a/5RfkoBlHrEDR+7Kdy1RSn5ZasrjXEkLxRoQvxCevTkBDzG5b9DwlcwDJnLAUGvdunscQOTJG9ZvJzN1w8E4buJadnCzfARwTg1zIV12HIqU7SYk9C9OR44F8opxglxVWUDWTX2x5niPpoNqzbZI8C0nVx9FP1XgdnTYRA8siVaxd6aCCgF2q7pl4v4V5RZ+0Aqln7b/qqisjDBzg386nlNflOeifq75m7FCI/attfxGDJFAclJTjFPYzticK1HF0NCTk9FtO5xEmB11CEpOMsLk/8ci5L3mQtG90nLp868rxZXviW7ZNjDe7vEpO91coSgad9Gyo6B7Ub2SPP+jq0Nj9bnWzowtE1SJajFOqehpjU1xWzyxOC8NO59QJBZReIEAokMjbVRjSwCowBvtEHLaYrYSYLKYcQH1cFEmrc5JMRCdvDjgZSv2/+RmbQJgHzw1lh+BIlTUitY3oie2nS3RqtoEgZwOj0XT3jQClIf9/1r01/1vMmIIF+SxTFcDMbNlP1VRkTrs2EaJvTAcAYqOKNxZfjXt9loEwpIrARJNOHtMVgtdsqNXg/MzHhM6/69ypZSPBOZB5viFh1Xg+waqlXpd6rKB9MfOrLDgxDo14itregxOSk7jN6gzCpRYiuWNXjCV6JjtrXJIU5ohP9NvGv1CHSA2xHiJSGl8VVkYvGb04Vi05UHd/NH7X1vgmtLx8QMmoiwnQq7LTNgpO0hF2vr54jFFooaLFS4S56MHtkbFChTPXPNXhoXV+c2hxYY1rUqrFFKZ17xmxhE6qOKFRQXA7oRyi4+hSc6QSSipZET+CGGbR1aso7etJCUl8yAeGek8ND6IPcnr2gNL0F+ANmn6i+2E2dO0iDQMDBaK6MwPHf10Xr0V9CjnIe3FOQIkWdN4IPj5fCIBuEhVwa3FxDe0+0H1FMrtSdWZDcKxXFQqr9P/0ek/GQj4iDHg+/E0+2Ldvfn6lSR/fIglhlh/yd2qsQBxCgkwG5vHuyud9IHGJiqo8zg3A3SCXTnY6bBZMiFCLTyLbnVanYCZ8wzbhv7ssdD4CHlzwnPDaxDHzw9gNDvwxumBPZj8mtTHZpprWmQoScDqOcB0sjyNltSK68Oqo3zaRufniI4A2Q1ZEWXOWCbYRB/Qei1uhUEtF5i3UYHUAxAd0sviHhiD/bXrDcf68DO5e75jsd+Rs0pWCA9rOL98jKWds++Fgin7G/3SVM14825O4Gd86LXLbDAExcURFPUMX4P9D1fQ1ETiCndUzyHGi069/AveWhChNObdJ55iymrQ2tQliYcB4joxDQIP7Oce5jAhyBMSy/WaJ8zvi4iOawuAIBU5RtfisDDIPjJZ/Z83pjpW5hQYz4aCqhRG3PnnJqa5fpJI0EyoKkiSABr2/195ZFHZCS6YxxFMC0zkGOzDdQk3v0rzQl3yL7fMPEO8rhLQziq0IDoEA7/2mKcPvLVcS1TBgvw+2PIZIiEVsnfL0dPqiliUUe4W4ELDILswiZ16Jb3bbCq5gvw8EZ3ht9UnluqixMJI8Es853Ls20mC7js/mexo3EoYbD7MbUJPTnyHQ3N3fY+PEyDbbJRUrcXaQjeFZT1Vaz/xOEtXRaR+/OFq6rSCBw3kfbZT4M+6FqsAoPGPRwNeTE8NulDpUmSY3YwrgEK2v66Ew8DaU8AtHH/SaeAewqghAL91+dqX2tr5dRJCRWzzQYu469GOQ1+OgJVg00RpmHcJ8uzGINKVxLNMZ5Ll5bKylwDTUzILXgd825cEGqhHdhXgKlbLsqrKS2YlnKYvTEtf79w2quLCXWP/Nd/S5yeqnTKZLUNghHKTSih1LLRcoIUiS7tyRlX+AKoOJmowaQOlgU11GplzUw3bLzi/YO3bOnx4+duTi2vPCYKaCVupOssSSz/96xue1aGXaCf4Km8nu60jkP5ITDN0u47QMZDAuaJ1qP3+3R6ul9wNe1hWbr/4DtkvYJr0J09nkt6tmNk8YUt9r9op4XPTAs/Cdl8tOJOYgj9d8mUz//8SwI4P5qq68i9YrTgB8UDGDSIP9DKSasOuc0ukFe4TiG92renOYxdY3i3gSgjIXyAxxUq1tc1nd3AdShEuU4nwad8tSqoKYVXYcyfRNWUsS+Wcn0pZfFQBt+uJRvq2qJrG7y39W5yaE+vd7HoOY0s4BZ2SnuoyhrUH+H2uXTwKBqzaCpYZAair7A6EEYz/AFfbKQvtkFfEGGPwcgpEE7Pkmmp/FBSwyuPexZDH8fE+BzU74VdwrGV9GDBv8ovYESAzyCAMZxc1D+ssdTA4oXS2OiGvwzC0l2rv5NRrnu+TpTlzddKHL/UKuQab4C5OVtf5qAgEdIlBCBljEtZXCkJGYlN+Q0yGx247yCHkrrn5CU9LE8t3obAYq+PGQOL7as8tkB8wXFyhHvsmF7ztRzp23f5IY9q/bPifgXajqKQAda0KcgBFlcRj0z3zqOlhoLTHTaV3WLATkmjGhOTWPe9h0O1XOkggZV5OvNMpC09rHeFmWBMvKq9bqbdmpwxx/jGaDoh6UU5mo2mkes1b1rVUVppZbzcVoBQQCIEbdDCFOQF1fMJveOedBqC+pfaBXIQE/a1ZvRs7+De8owFGYxqMgOp94CKR6yl2F0kMJB8ZtSREiRe65qz/TaqOyytnu9xmAHEJu6zVKQTvnmoZ6T0TmT4w2O4USXTxnoJYnwTufpGqFbcU5Zo7hMZNIlenDCwvCfujlly4WBdc4qj76ugBwVjBPOTtngFjweSHuzxXE4ePrbHUSnjcF4/kyDmvHcOxoqGU8JzphdZTrIj8hD8k7WkQ7ytr48tmh3/N28sxCTCFrIyMFnzCRlcsBAKcBw3QGjTcABrLGYPcp/qS+wgfOHms2zViKjQ3cVd1nrkKb+NhC/yGkC6ufPAA0rJ19mGNxIUOIv8F0pYA5PRZhu/m4erL6zuXoIpgaoPAjpTxyvPdPH8/ddPx9saSTSTFDJlED9vjIg/0MBIf23hScfSeMJSKJanF9V6ED1pAXZ5GJ0XHn9Y42iujyMne+NK/n+8kYE9HTKtDsiFMjxY30V0T5nGbjZSoqxXmurXlIZV5a5dCp0IXpqpSyAk+mqRr90jJ/NRLW6x5q8K7mlO3CeEzE+rjQ57lkLu9mdhl/HmCWuVWwu3RZve0cnR5z1RUbvxh48DmfhDZez1+3L2t3DQSzkaECoLWzUdCx36l1rAs+oMmn69eKX4JFQmspDu7zi31D+yrvisGbN0Xr5se8ojAPPvEfUXhOK08hA8TOdl8eHD4fANMdbTrskKRWyeECcGxWauTOTQBpFJfdN2ZU/8qT2lXwOQttjsXhxkUeYyDwSWy4wjhhDhoCw681BvhbzstJ8wykw2tmtO8L65mt3qyBM/dZZhMN8ZLKfxL8hFc7Ko3NSFL3q8+zV8zPC7cAZzPS3ytTIG5Xnk4bpJY9Hl7lIEz0X+iMjQC3y5MlaD7lapzXCln2YHE0PYgWegBcfg5GXtJtbkarVRRDSo59KgL4UTHsmjg7OmJc7iW5R7UABaCTrXz9o+dRCo6p98YCLTu528sNKxc1H5iaLd6Xa0kWwDBoziSnXgdyLudBIhmnqOwmy5Up7ZIAYdDpb7kvYYdVkReEr/1+LDn8CKHsgmDneOgOKDi7iftjIwceZEpAHPW+45KxxOo55nv0pNJBxUX/7Dwy+AmPbi/r9h7o1Cj8zjtZg2IUCh3LBF8q2H7b90pezKs26QAPXxbBTfA6+KJ+xBL7zgJvxb4wspPycF2+YCQ9WI+bEuXz4664T4GIh7kMA443Xq+8zlC94IzJN9ZMp73HieoIpWzEHxnCll9z9vcIfNU5Ldl0+q+oexT1t83tCJ5blcznEr46ZW+dQNXNaaLlyzQluc0pLSwqwjcOntHqhK4rJNlLz0VYPOKW61VM32MIWRo/PQjmnX21DbXpH+f5jh7BHS8BS8BhI8uGoKr9vEWAAt2P4sWr5caywibd3cHBnHnNWEOoKmBlfus95IPW9ffy+SB0IBBvXTCqW0OhOAqTP3F4WqP+pcXDn49RMibZldxFbDKBiAXVXFRSawYrFDlEetKqvCUSkE5ex9cWJdbFmyWC132dWr1ManIY4egPLFWoeYdQRKEkLtdfWexF2xE/sbMK+iufEH6PHv9kO0oObS8GAQD3lokGCyXUm+buP9TVxER8+UcTSiNMK55lk6+mov0uqIMUFt6VxmY86Qr2wO4OzBPjpMf3CqAhO7zhWqaGNNQCcjwSna9swyvBIy4mZpBCAse31+c6LjFJWsYoG3M3ZltBe49GdplgqHtmUHOS/xt598SXUHXE5XOraAJPOH615Ts3iGSIzv17eRo01mwi/eE6ny7wpZZIgYQqJ9SykKopRsO8Aa3PUR4PThG4TCXq7KaCZRynUFUhrpKSqxEkhCJ8wP066DHwmpQvDe5KfahndJEI2RLmJVov1yETY7kCIhsAIBaY/9BQsxicVALd+88R8wHvtjtFNOCjjVx+FCQWn1kOHRe2snu/LeLWsMUXvzzksfzZ4hBD/VlpR+CT4b86rbMC04mMo9/S4+qbkWU2kfTUBpZ/rpExOTFYyjEYzV1N73D3aj/Mvdq7qf7dKMEoYq9RAJ6b3X5tc8TDSLq9o40LXcAiVpr8UMoggVMqBOc8CPwuh+wLR5qkmrvAI+O78yylMfyZrNy/ezqdPik/L9HpsDY/WahYVbRnPhfCFaZGSmi7Py/2T0knbNIvfPe7czzfZZfIsJB+m0czaOILQSvFSvA50DmJS5tyoeAw4y2AmTgXCjjHAUHhpPGlK33d7ZLVWpQOMBbKM1HmiiPApzvXW8ls22Do70N7MEGhc52ZuDCpReiektNkAYw6YOSYIAU6WTAWndTLAN9aN9SuApsk0u7fcW72QKPvv3Ta5wdLhYAmyXjkaQP/MtQDPzsnC43UOJn1XRunfZbGHB3xFerg3v45oIsN0obm4IDTBEorrrhVAndXyVb441TA1WwnT18udT2yN/WzdYaZ90xQ+yCG8yP5hCZN40QNlyQ10qU3Fk7tBvGqtm8wUrMDeOrLM0Ubzt2ee8wDSUqRobDdPidK5j67Zguwu9mA2TPxou1wIerkXi5PcnlCqNv5mxJdckWCZObVOn7snEFVy1K4yoWhmsxHgvbnO15NnuF70BlfebcR7h9yo8G9OaWo4AcOLsvtU0L1PvgmXSWWQ8JoEC8sO6Km9XhUfm2Q5OaMjbXvCDhoEpBHyUscRWODlJ/UEl11Lxy5S5WJfYeFqzg1V9kaj7mquxUcS1MO2zlfqLnQcybP0FO++EN/MDAHk41aUyNFXxp4t4POUZidiOFbsFF5xS0MwJd7ivS8BnorVCkqxs8s55QAxlaBnC2uHxlMlDBqim65bEmfTaxUm9Y2HbSK6QVNfQ78DtsKo4d4o6CFKST7sR4V+ocSuYD1twlbIFs9SQbJ/fQG/xRJjKj9zHJcTkxhG5sbF9ukDV/bdHnTWy2oWdKIA7678Z7RShcLx2hkxzIlG3VzW+I0vG2FK8/SYXq25jV69dSgaKmKdU8K8keSRYKN3Pj/p5/D1lzL5Nw9y/XWeGSm1PRm8fRr5MkW4gHgXReK6PUQEyG0tGiRP8tzjPjkhfrJBQeccrodRCJOJKzJ+B2/wD98v+hUHWA0YVE6RgtR0gxa2fTFVdEtqAc4ijv2yiStgEV/eAzDqybbPOm1U1J0Rhren9Bnro7SkHGMpNRkFwvKPHtGhdh53+ZWXUqbRscefTOvbEH4dZ5h5iH3QiiexINnBkEJV3D6w4dsVYsUkqxCmj2j51cSho0W+V9WIoBGQx96pD77tawOogUjIESAOzks/4WQ2sspPnird51dQDyoIkKaWNrAC/LK/rZT+9aT6T1LvX/9rUPiVuNGCS68LL34cVi0nyPwiWkmEggcZGb6Mg1j+qyWOqFK2uvL6aPCRZr8KdmflgHG2XHLQ+rrqQ8Lk3dkTEM0jn5BIzzzXx8eKlsJrmPBC+Y1cGnqA2/gjJE54LfseLajOKMEsABEW3faQ+B1cFTDdi8FOES+p9zM+jTMZ4c+7YrW1DguTOX/XF7B8A9u8Dk8oQ+sroZkLx2RzxtG1AnmCUjoj+AqExaO9w1Hzah29xEkQw+5hq7GwNd65ycpsgZWN096TPgGW4TzxjPcRQsagRrYfDnryLeRoH/g7V2FyXD2dEmiWuEjk+0uJUhIIZRWRVSrkC/xPPkjgnnaSttiqSXs0V3DS+isXMLFA74JLATyrpHomOPRk7Kd+bDPGHpTtaNJPoKNIAU3cb57p7kPgcvK03lt3sqjhivkaTRhWZreY8DdMoWydbCVKQ4fE5ohpzDBNkHDn3lAD00s/3ScDSpdB7IX5qSVwt0kLVvO/TKi/yh+tP3NxReDOawTT2frY9XFGWdQ98zYi3dtpgT/lOhZ1Nao8Q/7ELjD0nkmQ7fb9t2CYgSiODIRNFXFg1VvNGFgNUs+CbgbZGSIXWdJXvbAse7w4o/NjkDJUquuH+ea4RO1PzIAHxsBai5klSLMEkF1PSeRA0p6sMma2T/HlUS0Uj+WgTDJepnMNKA2f9OYXzkpnu821B5jbgbCx/QDDMA2jIqo7RNiUTPRjEbrOdTeYxV4++wvlakMnktgqMscNAgoc9P+vONjQaEhEK7QgVbSfGPNXMOVeqLETN/HLHPbiLRLXLCPKLNenTEUua4y4QD4IGsSzuGmeM0jfVMBbY33XvTljU1DlEawA9kgP/MbOEHcZRt/xcA5FBbzrzDSutp50pLcr0+uxO2Hw+PEArvZsswJW2htJ6rolMerLpGjik00IEeBDfQ/RIVadn/PDLdth9xZkfG/JtK5cIy3BxiN3HvIZWu/OMOnHkH3ox8JEmdu9qVALcCb8zup1HDZw3Ezqwy+TMoTCRe+XzgxA0SWiG13NMXn1HCmG6jJhQWw51RtI/mAUmzHimVShS3VckhlMyUvz1VzBmzarMtrt+7a8sfqZ+8UmCJibNLSpmZ9qL+SZQ9MMNucbUVbAH152lbEQgQ4RWeYmIak1myBBED+ZcQYVpBJJ7VhvN/vibdLx07/AukjYaMzyUCrk0PXuRdxqKJaJ5TE2E/mbioXEyT0fzvStOQOoAu+KmWljNrWtPxAMI0cfd3PGhWHJ8BCOzLHdS6eV/wJgxOVJmNGxh6I5YsMOrzVICLf5ZXutdtPAthBpVWlisZ0fwMbwkeBRYdZ8O1o+79wdVeE/Tgm/8Z0IGlfw3OdBwkfnSUPZAXMdPHw0LEKtAb1NuAPaRXq/Y8WJ/vnRHfS3okrGNwMm4Iic8JcExyAG3VtFp5Fh4Gn2siSNtpuYWSpn69QnRdHI4iVQNYe9KUnmLpJCWcv2v2OHJsbq1dztTQeu0rkSsC9V+w0qEwwga7lZx0AJyEwJlJl+4x9egp++xZRowVH7FyzgOPVKQgCnHin4L9/qzcRJwHOhN2ccQujuHh+9DUDcJ19EzsBpuNCfmXTGIoigDfk+FAqbL3S6ongS4uMFFlLNeiJ4A99Pst5X6kB2ZjTAQikmDKQpyXDlCIzIh+yuXgNTU/XcoCffthd+rB3ap9LoWETJax5I2XxPr0RPq0nMKIY0QL0U6bHQ6SJFx5RFwU415w9gb6cBwVbfQMDDcn8H5NLdEZH3B8pGNk1RYrwci9VjQQ7sk5udZ6zAXq9qEX9ge2r5swQv/oz28I4SEOuiCMQ1YGtWQjBLKcNNMyG9s7xzyS1lW+DHe27CobhS9G3SpXIpDsJU+RTE3oATcpo0ImSOdE4KK6hT5Qd/r9r/4MGKmAHUAK3v6dqjuR5qJ9CmXzjRhh4KVvRWCSN9Jv7+Qn0exsSt88Y/XrSORQMiTknGkzlXM4tXofN89ol775qFGEbGhTx0v4FuVmHSalGoE8Sc/Qc2lV59bTkzujkMyR+550UmFxzjVHpw+NkCyUL3u9ps1c3q5Kq/jGLzVVyhYxWwmTr1MouofwC2HTDoVyIx8fMLenM+Sn4tcQFkRuKjOZ1+Ny/BQtdBn76FtV8IIeP/29KafHDjd85tJfqScvUqKxZWIrwTyeRkrLe0IjutBVs5/Ykbh3LXnESK5t4IG/1hNPYE9c3BzI8we4aWsqB3Un0cwYXzxXw1hrFvnDvGUDuYem1fGUWQ0pZqKpI5bOH5fnzsh8rsIuj5f/WH/cfiqoMWc88264caks/mI1nm9m0hExvGAQFtVSX4nyew0MBigMP0Crpr6B2zAiebRrAur4rJ4OJ/EjVN5yQcfqijx/2EbMkbaWjPO0AR3q/mz0VhYQzp9QyI0ftnITuuvK6E3E4AU7PKmA4Ilbd7vLp9wVeysLQlAqU1yIPNWxnOE/JjXRpj6d5xMrNZIjVpa4CR3fhXjGAUs2MQqmeIwWLIRpvdCKauWRjOKgIDSOlzuv2Ylolo65Cxesi13D4zPsGic7C/le/p5QGFMj1tdoMFm4x+5lH6NNVKFNDVzOg3PbMcp4Pms2jeJlTasbP+Kgll71x3Hs80fNTAu/WcbkeEVSKu5j8SEHNxfTDPkTtF8EofjgpnOvNIno08Rp9y9Y7j/Ek0vLGu8G6W32flGb04jcU/Ll3dlYReyxNXNk+uNUWfd5PdvohG25Us2ysC1lKeffjXu6LyT2nm0FjY9UsvFBve+Lii8rM7YdV0dezjnzaAd3ASuxum6wyLkoD69bxaoBJORhN77OuocNjnVuPO+V6alm9XiWsgShzc8L3ghihjiq4b3kQi8ZGCKKf9TctFDOey83VqCn0t0r0aGNIfIeCQBMr7+YnVbHIboS9wmBvkSYEEyaS512h109YI9k3rxiYsAlYxlaxD0y7LGE1PDJYtDJD8DC4Za+ZQmTEO00DF3iRGySbW34yK/tjh7lVATNdTgLqdMdmF/ZrowZW3RlK7Y+4csWcAIe9TYFNJr7hwwKwfmgdIfXE3od/CC5yKgZhIyBLJqw4q8nhoSU2MChA7J8KA0M97haHzAQfV6m/ym9aYt9kgvti4bThtjQc4lIZpnX8gW6/wP4vT31OdZWOVVrxYHQ3yj5pOKacz+8JSm4A2aMChdmbsEgtXIaM89U0h90CWjLEhX5dk1/w/iTp1TfSdyaf55xwx+PC8MqXp6Vyk+qe7EoIoWqLepZwkAr4hZqRf/dIp9PXorhV9Yi8JnIz9uX6xSkPMhDoxe4RrSasES67zGZsD4DBCqP3YZSagrOGjGQGMFeNXKFOAKzqaxt2YZvUt39vPBBscHVWtyB21sVN3m9r/8hEVzRA7G2KbfyBpam6kcfpw2WFjWY/xMpATUkwxO91VPsBCqqm6usd/y/fJ1BMSyXeti9OwqHwxq+1kD9lSGDYW540MoLmKCFdVzgOuU3WS5OUAcaub3reZN7Gq+FyDufRJSq7iHur7gDNLYzEYMQb+xv17wH60YKgxJmnqvl8f9hekCtmxALM3wjg1AbtChaHAySqBZToOf9JJpSxv3Nf9+FUnYDV3whg2rCo/yfX0FR6nWvG2gHsNuKzq3n9j25oSHT5nh1EFEn5AiULpPjT87aowbglLkZ8o1rqvkDJXhyc3Esa90VhNqIpDRYHm7ys5LFxofeYhsZY3Da4WpUEwodYbKeFnjqTI86ibtIlEFfDk7SskUuUPwWvAWIqcwNGRn54LmwFpVaIDZYX4oCwUa14cR1wJO/re0s/GbKKRHeDQwZpc2xyL6uEMgPmvzoTrMXAa8N/TVZtglJjzoSxmoQCQPuRx14O4qbyyNSfK7CjLCEzelbk6++w5rkYZH21/i2YlZlTmTTeOeo5fmTmqtyPpp3P6DOS7mpIcN7G+p0C1p/Ve7N0yw/qzxSk9EN4v" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CEE05F68" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+</div>
+    <a href="#C" id="gotocenter" title="跳到主要內容" tabindex="1" class="sr-only sr-only-focusable">跳到主要內容</a>
+
+    <div class="app">
+        <!--最外層包裝 開始 -->
+        <!-- HEADER -->
+        <header class="home">
+            <div class="container">
+                <div class="header-wrapper">
+                    <div class="row">
+                        <div class="col-md-3 col-xs-8 logo">
+                            <a href="/index.aspx">
+                                <h1>
+                                    <img src="/assets/img/logo.gif" alt="保險業公開資訊網站" /></h1>
+                            </a>
+                        </div>
+
+                        <div class="col-md-9 col-xs-4">
+                            <div class="menu-mobile">
+                                <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" target="_blank">
+								搜尋
+                                    <img src="assets/img/search-icon.svg" alt="搜尋" /><span style="display:none">Search</span>
+                                </a>
+
+                                <a href="#" onclick="openMobileMenu()" title="選單">
+                                    選單
+                                </a>
+                            </div>
+
+                            <ul class="top-nav">
+                                <li>
+                                    <a href="#U" accesskey="U" name="U" title="上方區塊" class="accesskey">:::</a>
+                                    <a href="/index.aspx">
+                                        <img src="/assets/img/nav01.svg" width="20" alt="" />
+                                        回首頁
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/customer/sitemap.html">
+                                        <img src="/assets/img/nav02.svg" width="20" alt="" />
+                                        網站導覽
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)">
+                                        <img src="/assets/img/nav03.svg" width="20" alt="" />
+                                        常見問題
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)">
+                                        <img src="/assets/img/nav04.svg" width="20" alt="" />
+                                        意見信箱
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/FSC/sales/login.aspx">
+                                        <img src="/assets/img/nav05.svg" width="20" alt="" />
+                                        業者登入
+                                    </a>
+                                </li>
+
+                                <li class="last">
+                                    <a href="javascript:;" class="font-sm">
+                                        <span>小</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-md">
+                                        <span>中</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-lg">
+                                        <span>大</span>
+                                    </a>
+                                    <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" title="搜尋(另開視窗)" target="_blank" class="search">
+                                        <i class="fa fa-search">
+                                        </i>搜尋
+                                    </a>
+                                    <!--
+                                    <form id="cse-search-box" target="_blank" action="https://www.google.com/cse"  rel="noopener noreferrer">
+                                    <span class="search">全文檢索
+                              
+                                            <input type="text" name="q" id="textfield" />
+                                            <input type="image" src="images/srch.gif" width="17" height="18" style="float:inherit" alt="搜尋" />
+                                            <input type="hidden" value="008155887231287897481:ghdoakum-vk" name="cx" />
+                                
+                                    </span>
+                                    </form>
+                                    -->
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- LEFT SIDEBAR -->
+        <div class="left-sidebar text-center">
+            <a href="/customer/accountquery.aspx">
+                <div class="wrap-option">
+                    <div class="img-01">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>統計查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="http://insprod.tii.org.tw/database/insurance/index.asp" target="_blank" title="財團法人保險事業發展中心保險商品查詢(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-02">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>財團法人保險事業發展中心 保險商品查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0" target="_blank" title="政策法規資訊(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-03">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>政策法規資訊</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://rm.ib.gov.tw/Pages/index.aspx" target="_blank" title="教育宣導(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-04">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>教育宣導</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+        </div>
+
+        <section class="slick-banner  page">
+            <div class="wrapper" style="background: url('/assets/img/banner.jpg') no-repeat center center"></div>
+        </section>
+
+        <!-- MOBILE MENU -->
+        <div class="overlay-menu hide">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeMobileMenu()">&times;
+            </a>
+
+            <div class="overlay-content">
+                <!-- <div class="icon text-left">
+                <a href="">網站導覽</a> | <a href="">EN</a> |
+                <a href=""><i class="fa fa-search"></i></a>
+              </div>
+
+              <div class="icon text-left">
+                <a href="">常見問答</a> | <a href="">雙語詞彙</a>
+              </div> -->
+
+                <div class="mobile-nav text-left">
+                    <ul>
+                        <li><a href="/index.aspx"" class="overlink">回首頁</a></li>
+                        <li><a href="/customer/sitemap.html" class="overlink">網站導覽</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)" class="overlink">常見問題</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)" class="overlink">意見信箱</a></li>
+                        <li><a href="/FSC/sales/login.aspx" class="overlink">業者登入</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- END OF HEADER -->
+
+       <!-- <div id="MENU">
+            <ul>
+                <li class="c"><a href="announceinfo.aspx"> 
+                    保險業資訊公開</a>  </li>
+                <li><a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0">
+                    政策法規資訊</a></li>
+                <li><a href="https://rm.ib.gov.tw/Pages/index.aspx">
+                    教育宣導</a></li>
+                    <li><a href="accountquery.aspx">
+                    統計查詢</a></li>
+                <li><a href="http://insprod.tii.org.tw/database/insurance/index.asp">
+                    財團法人保險事業發展中心保險商品查詢</a></li>
+            </ul>
+        </div>-->
+
+        <section class="page">
+            <div class="bg-gradient">
+                <div class="container">
+                
+                <div class="row">
+                    <div class="col-md-2 bg-gradient-yellow"></div>
+
+                    <div class="col-md-10 detail">
+                        <a href="#C" accesskey="C" name="C" class="accesskey-content02" title="中央內容區塊">:::</a>
+                                    
+                            <!--內容 開始-->
+                            
+
+    <div class="row text-left breadcrumbs">
+        <div class="col-md-12">
+            <a id="ctl00_MainContent_HyperLink2" href="../index.aspx">首頁</a>
+            /
+            <a id="ctl00_MainContent_HyperLink3" href="announceinfo.aspx">保險資訊公開查詢</a>
+            /
+            <a id="ctl00_MainContent_HyperLink1" href="announceinfo.aspx">單一查詢</a>
+            / 
+            <a id="A1" href="life.aspx?UID=27935073">富邦人壽保險股份有限公司</a>
+            
+                        / 各項財務業務指標
+        </div>
+    </div>
+
+    <div class="row page-title">
+        <div class="col-md-12">
+            <h2><span id="ctl00_MainContent_lbCompanyName">富邦人壽保險股份有限公司</span>
+            - 資訊公開說明文件</h2>
+        </div>
+    </div>
+
+    <div class="row content">
+        <div class="col-md-12">財務概況 - 各項財務業務指標</div>
+    </div>
+
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="">
+        <tr>
+            <td valign="top" class="contentbg">
+                <div id="contentbox">
+                    <div id="form_date">
+                        <span id="ctl00_MainContent_lblQyDate">資料日期：中華民國115年8月</span><br />
+                        單位：%
+                    </div>
+
+                     <div id="ctl00_MainContent_Panel1">
+	
+                     <div class="title">
+                            依國際會計準則(IFRSs)編製之各項財業務指標(自民國115 年第1 季起適用)    
+                        </div>
+                         <div>
+		<table class="table table-bordered" cellspacing="1" summary="資金運用表" border="0" id="ctl00_MainContent_GridView2" style="width:100%;">
+			<tr class="info">
+				<th scope="col" style="width:5%;">列號</th><th scope="col">&nbsp;</th><th scope="col">財務業務指標項目</th><th scope="col">申報頻率</th><th scope="col">115年度第2季金額</th>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    1
+                                </td><td rowspan="25">&nbsp;</td><td>負債占資產比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl02_Label1">85.68</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    2
+                                </td><td>保險合約負債對資產比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl03_Label1">72.05</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    3
+                                </td><td>保險合約負債變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl04_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    4
+                                </td><td>淨值比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl05_Label1">15.30</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    5
+                                </td><td>保險收入變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl06_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    6
+                                </td><td>權益變動率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl07_Label1">66.44</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    7
+                                </td><td>淨利變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl08_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    8
+                                </td><td>資金運用比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl09_Label1">100.31</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    9
+                                </td><td>繼續率（十三個月）</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl10_Label1">97.02</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    10
+                                </td><td>繼續率（二十五個月）</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl11_Label1">95.47</span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    11
+                                </td><td>資產報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl12_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    12
+                                </td><td>權益報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl13_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    13
+                                </td><td>保險服務結果對保險收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl14_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    14
+                                </td><td>保險服務結果對稅前純益比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl15_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    15
+                                </td><td>合約服務邊際釋放對保險服務結果比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl16_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    16
+                                </td><td>損失組成部分對剩餘保障負債比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl17_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    17
+                                </td><td>資金運用淨收益率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl18_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    18
+                                </td><td>投資報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl19_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    19
+                                </td><td>淨投資報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl20_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    20
+                                </td><td>營業利益對保險收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl21_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    21
+                                </td><td>稅前純益對保險收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl22_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    22
+                                </td><td>純益率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl23_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    23
+                                </td><td>每股盈餘</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl24_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    24
+                                </td><td>投資性不動產與不動產</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl25_Label1"></span>
+                                </td>
+			</tr><tr class="tb3" align="left">
+				<td style="width:5%;">
+                                    25
+                                </td><td>附註說明</td><td>&nbsp;</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView2_ctl26_Label1"></span>
+                                </td>
+			</tr>
+		</table>
+	</div>
+
+                    <div class="memo">
+                        <span id="ctl00_MainContent_Label5" class="info2"><span class='brown'>※115年度備註：</span><pre title='年度備註'>1.資金運用比率之計算係依金融監督管理委員會112年4月14日金管保財字第11204910394號函辦理，且自114年第三季起，包含以發行具資本性質之債券及其資金運用為目的之國外籌資事業之金額。
+2.本表係個體財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_Label6" class="info2"></span>
+                        <span id="ctl00_MainContent_Label7" class="info2"></span>
+                        <span id="ctl00_MainContent_Label8" class="info2"></span>
+                        <br />
+                        <p>
+                            <span class="brown">※更新頻率</span><span class="brown">：</span><br />
+                            每季更新：屬第一季及第三季更新者，應於第一季及第三季終了後四十五天內更新; 屬第二季更新者，應於半年度終了後二個月內更新。 每年更新：年度終了後三個月內更新。&quot;
+                            <br />
+                        </p>
+                    </div>
+
+
+                    
+</div>
+
+                    <div class="title">
+                            依國際會計準則(IFRSs)編製之綜合損益表(自民國114年之前)      
+                        </div>
+                    <div>
+	<table class="table table-bordered" cellspacing="1" summary="資金運用表" border="0" id="ctl00_MainContent_GridView1" style="width:100%;">
+		<tr class="info">
+			<th scope="col" style="width:5%;">列號</th><th scope="col">&nbsp;</th><th scope="col">財務業務指標項目</th><th scope="col">申報頻率</th><th scope="col">114年度金額</th><th scope="col">113年度金額</th><th scope="col">112年度金額</th><th scope="col">111年度金額</th>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    1
+                                </td><td rowspan="5">財務結構指標</td><td>負債占資產比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl02_Label1">89.32</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl02_Label2">89.25</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl02_Label3">90.74</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl02_Label4">94.63</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    2
+                                </td><td>各種保險負債對資產比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl03_Label1">77.17</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl03_Label2">78.11</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl03_Label3">81.82</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl03_Label4">86.21</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    3
+                                </td><td>各種保險負債變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl04_Label1">2.11</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl04_Label2">2.62</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl04_Label3">0.03</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl04_Label4">4.98</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    4
+                                </td><td>各種保險負債淨增額對保費收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl05_Label1">29.51</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl05_Label2">36.84</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl05_Label3">0.42</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl05_Label4">72.77</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    5
+                                </td><td>淨值比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl06_Label1">11.35</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl06_Label2">11.39</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl06_Label3">9.80</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl06_Label4">5.67</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    6
+                                </td><td rowspan="3">償債能力指標</td><td>關係企業投資額對權益比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl07_Label1">15.57</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl07_Label2">13.05</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl07_Label3">15.16</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl07_Label4">21.51</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    7
+                                </td><td>初年度保費比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl08_Label1">106.05</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl08_Label2">116.65</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl08_Label3">128.25</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl08_Label4">79.13</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    8
+                                </td><td>續年度保費比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl09_Label1">102.20</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl09_Label2">106.76</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl09_Label3">93.56</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl09_Label4">73.74</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    9
+                                </td><td rowspan="7">經營能力指標</td><td>新契約費用率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl10_Label1">29.55</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl10_Label2">30.53</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl10_Label3">26.07</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl10_Label4">15.72</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    10
+                                </td><td>保費收入變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl11_Label1">3.20</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl11_Label2">9.16</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl11_Label3">0.13</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl11_Label4">-25.29</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    11
+                                </td><td>權益變動率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl12_Label1">2.70</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl12_Label2">24.76</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl12_Label3">81.62</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl12_Label4">-54.78</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    12
+                                </td><td>淨利變動率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl13_Label1">-38.97</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl13_Label2">184.44</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl13_Label3">-44.93</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl13_Label4">-35.92</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    13
+                                </td><td>資金運用比率</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl14_Label1">100.46</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl14_Label2">100.39</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl14_Label3">100.24</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl14_Label4">100.84</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    14
+                                </td><td>繼續率（十三個月）</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl15_Label1">97.12</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl15_Label2">97.11</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl15_Label3">96.03</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl15_Label4">95.85</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    15
+                                </td><td>繼續率（二十五個月）</td><td>每季</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl16_Label1">95.29</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl16_Label2">95.47</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl16_Label3">93.10</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl16_Label4">95.97</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    16
+                                </td><td rowspan="9">獲利能力指標</td><td>資產報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl17_Label1">1.16</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl17_Label2">1.92</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl17_Label3">0.73</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl17_Label4">1.32</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    17
+                                </td><td>權益報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl18_Label1">10.07</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl18_Label2">18.57</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl18_Label3">9.46</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl18_Label4">15.06</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    18
+                                </td><td>資金運用淨收益率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl19_Label1">2.96</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl19_Label2">5.22</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl19_Label3">3.63</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl19_Label4">4.42</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    19
+                                </td><td>投資報酬率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl20_Label1">2.70</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl20_Label2">4.79</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl20_Label3">3.34</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl20_Label4">4.05</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    20
+                                </td><td>營業利益對營業收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl21_Label1">12.60</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl21_Label2">19.20</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl21_Label3">7.65</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl21_Label4">14.06</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    21
+                                </td><td>稅前純益對總收入比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl22_Label1">12.82</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl22_Label2">19.42</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl22_Label3">7.88</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl22_Label4">14.89</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    22
+                                </td><td>純益率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl23_Label1">12.25</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl23_Label2">17.16</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl23_Label3">7.47</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl23_Label4">13.38</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    23
+                                </td><td>每股盈餘(元)</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl24_Label1">5.29</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl24_Label2">8.67</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl24_Label3">3.05</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl24_Label4">5.53</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    24
+                                </td><td>投資性不動產與不動產抵押放款對資產比率</td><td>每年</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl25_Label1">7.52</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl25_Label2">6.94</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl25_Label3">7.49</span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl25_Label4">8.01</span>
+                                </td>
+		</tr><tr class="tb3" align="left">
+			<td style="width:5%;">
+                                    25
+                                </td><td>&nbsp;</td><td>附註說明</td><td>&nbsp;</td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl26_Label1"></span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl26_Label2"></span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl26_Label3"></span>
+                                </td><td align="right">
+                                    <span id="ctl00_MainContent_GridView1_ctl26_Label4"></span>
+                                </td>
+		</tr>
+	</table>
+</div>
+
+                    <div class="memo">
+                        <span id="ctl00_MainContent_lblMemo1" class="info2"><span class='brown'>※114年度備註：</span><pre title='年度備註'>1.資金運用比率之業主權益計算係依金融監督管理委員會112年4月14日金管保財字第11204910394號函辦理。
+2.114年本公司未適用人身保險業外匯價格變動準備金機制之每股盈餘為12.90元。
+3.本表係個體財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_lblMemo2" class="info2"><span class='brown'>※113年度備註：</span><pre title='年度備註'>1.資金運用比率之業主權益計算係依金融監督管理委員會112年4月14日金管保財字第11204910394號函辦理。
+2.113年本公司未適用人身保險業外匯價格變動準備金機制之每股盈餘為9.50元。
+3.本表係個體財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_lblMemo3" class="info2"><span class='brown'>※112年度備註：</span><pre title='年度備註'>1.本表資金運用比率之計算係依金管保財字第11204910394號令，業主權益包含保險業依法發行之具資本性質債券。
+2.112年本公司未適用人身保險業外匯價格變動準備金機制之每股盈餘為1.16元。
+3.每股盈餘及未適用人身保險業外匯價格變動準備金機制之每股盈餘業已依民國113年度股東會決議通過之盈餘轉增資發行新股案追溯調整。
+4.本表係個體財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_lblMemo4" class="info2"><span class='brown'>※111年度備註：</span><pre title='年度備註'>1.111年本公司未適用人身保險業外匯價格變動準備金機制之每股盈餘為7.34元。
+2.每股盈餘及未適用人身保險業外匯價格變動準備金機制之每股盈餘業已依民國113年度股東會決議通過之盈餘轉增資發行新股案追溯調整。
+3.本表係個體財務資訊。</pre></span>
+                        <br />
+                        <p>
+                            <span class="brown">※更新頻率</span><span class="brown">：</span><br />
+                            每季更新：屬第一季及第三季更新者，應於第一季及第三季終了後四十五天內更新; 屬第二季更新者，應於半年度終了後二個月內更新。 每年更新：年度終了後三個月內更新。&quot;
+                            <br />
+                        </p>
+                    </div>
+
+
+                </div>
+            </td>
+        </tr>
+    </table>
+
+                           
+                    </div>
+                </div>
+                </div>
+
+                <div class="row text-center">
+                <img src="/assets/img/bg-city.png" width="100%" class="bg-city" alt="" />
+                </div>
+            </div>
+        </section>
+
+
+        <section class="link">
+            <div class="row text-center">
+                <div class="col-md-4 col-xs-6">
+                    <a href="openData.aspx">資料開放宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="Information.aspx">資訊安全政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="privacy.aspx">隱私權政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="#" class="hide">無障礙聲明</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <p>
+                            金融監督管理委員會保險局 版權所有
+                            <br />
+                            220232 新北市板橋區縣民大道二段7號17樓
+                            <span>電話:(02)8968-0899</span> <span>傳真:(02)8969-1300</span><br />
+                            紐約辦事處：1 E.42 Street, 13F, New York, NY 10017, U.S.A. Tel:(1-212) 317-7326
+                            <br />
+                            倫敦辦事處：46-48 Grosvenor Gardens London SW1W 0EB,UK Tel:(44-20)7628-1501
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <p class="border">
+                            歡迎連結使用金融監督管理委員會網站資料。引用時，請註明資料來源，請確保資料之完整性， 不得任意增刪，亦不得作為商業使用。
+                        </p>
+                    </div>
+
+                    <div class="col-md-3 text-center">
+                        <a href="https://www.gov.tw/" target="_blank" title="我的e政府(另開視窗)"><img src="/assets/img/gov.png" alt="我的e政府" /></a>
+                        <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20230913102307" target="_blank" title="無障礙網站(另開視窗)"><img src="../assets/img/standard.jpg" alt="通過A檢測等級無障礙網頁檢測" /></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <!--最外層包裝  END-->
+    </form>
+
+
+
+         
+
+                
+
+
+
+
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="Scripts/bootstrap.min.js" ></script>
+    <script type="text/javascript" src="/assets/js/slick/slick/slick.js"></script>
+
+    <script src="/assets/js/main.js?v1.1"></script>
+</body>
+</html>

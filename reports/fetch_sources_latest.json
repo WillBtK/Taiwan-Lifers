@@ -1,0 +1,518 @@
+{
+ "run_at": "2026-09-10T07:52:49.538991+00:00",
+ "sources": [
+  {
+   "name": "tigf_holdings",
+   "url": "https://www.tigf.org.tw/content/2025/file/%E4%BF%9D%E9%9A%AA%E6%A5%AD%E6%8A%95%E8%B3%87%E5%9C%8B%E5%85%A7%E5%A4%96%E8%82%A1%E7%A5%A8%E5%8F%8A%E5%82%B5%E5%88%B8%E9%87%91%E9%A1%8D.csv",
+   "needs_relay": false,
+   "status": "unchanged",
+   "sha256": "2c703e733ac1f90951fe1d3a86d19c7083b1eecac7107928e11d6abdb74dc4d1",
+   "matches": "tigf_holdings_20260905.csv"
+  },
+  {
+   "name": "FSI_life",
+   "url": "https://www.cbc.gov.tw/public/data/opendata/financialstability/FSI-%E5%A3%BD%E9%9A%AA%E5%85%AC%E5%8F%B8.csv",
+   "needs_relay": false,
+   "status": "unchanged",
+   "sha256": "39d7663a2df86e09f75bea31583c9a9ce7f886e7c9c23b8f822d33085164f76f",
+   "matches": "FSI_life_20260905.csv"
+  },
+  {
+   "name": "tii_I171",
+   "url": "https://openapi.tii.org.tw/TIIOPENDATA/API/CSV_EXPORT?TableID=I171",
+   "needs_relay": false,
+   "status": "unchanged",
+   "sha256": "dd09b3f4a4b74341c1d7dc5914835d3689227627b75a544a41e8a2c413d6f623",
+   "matches": "tii_I171_20260905.csv"
+  },
+  {
+   "name": "tii_K47",
+   "url": "https://openapi.tii.org.tw/TIIOpenData/API/CSV_EXPORT?TableID=K47",
+   "needs_relay": false,
+   "status": "unchanged",
+   "sha256": "093824f00fc93062956a6a047ca77614aea94800ea4b2f43a5b20441e5eaa097",
+   "matches": "tii_K47_20260905.csv"
+  },
+  {
+   "name": "json-06161610",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-06161610.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "052ec8bd169e1188c351dedd040c33641171de29d04e81f2b887730837c850ba",
+   "matches": "json-06161610_20260905.json"
+  },
+  {
+   "name": "json-06021011",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-06021011.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "a4b4fad25e8ba73e05e91cddb69b99ca56e7e1a62defaebd9e7e7c7ebe282e27",
+   "matches": "json-06021011_20260905.json"
+  },
+  {
+   "name": "json-05010111",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-05010111.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "5e5ffa6dd1c1ea7fdc6ceb5ebeb79604f88b61cfee6a8558d293e3947da3baf1",
+   "matches": "json-05010111_20260905.json"
+  },
+  {
+   "name": "json-05020511",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-05020511.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "2a594ef68a29ad19eab0c64c7c9f4420cabe9cfdcdb0e2003e880da114dedc00",
+   "matches": "json-05020511_20260905.json"
+  },
+  {
+   "name": "json-05030310",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-05030310.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "1c521d5deb4f8eb132e4f13a22030c600069a7fca98872f94a2eb9188410e384",
+   "matches": "json-05030310_20260910.json"
+  },
+  {
+   "name": "json-05030311",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-05030311.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "a30e02cafb133936954adb35ca98accfe587790bcd85c937975dc5cee433acdc",
+   "matches": "json-05030311_20260905.json"
+  },
+  {
+   "name": "json-06161601",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-06161601.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "d68e2b454845ec752bdc08868f87f83ec36370c73695fcb710c90dfd806e671d",
+   "matches": "json-06161601_20260905.json"
+  },
+  {
+   "name": "json-07010801",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-07010801.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "f75ff22881b1ef82e572e5a08161d34d599af5a3101491142f476761fe80f68f",
+   "matches": "json-07010801_20260905.json"
+  },
+  {
+   "name": "json-07011010",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-07011010.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "185f0a03217b0b0ec6b5d3237ef411f484ff734dea1dbe5f0830ad8147369acf",
+   "matches": "json-07011010_20260905.json"
+  },
+  {
+   "name": "json-07090901",
+   "url": "https://ins-info.ib.gov.tw/opendata/json-07090901.aspx",
+   "needs_relay": true,
+   "status": "unchanged",
+   "sha256": "2cca97975dde8b777e960eb22163088e7428626c842ba3b744f9d45b1f148f9e",
+   "matches": "json-07090901_20260905.json"
+  },
+  {
+   "name": "Info2-1_cathay_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=03374707",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "abd1dc39897fe2380200d5be04005bf0fd0bfedf5afecb22a34974125cea2118",
+   "bytes": 31428,
+   "path": "data/raw/ins-info-firm/Info2-1_cathay_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_cathay_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=03374707",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "08982a16d3cf8cfb2d5134bb107dddf6fa9a9f3b2141415e8fe1c2cacccd5300",
+   "bytes": 125209,
+   "path": "data/raw/ins-info-firm/Info2-2_cathay_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_cathay_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=03374707",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "d65165cc2a2d8fb21dc1525b426132ffd495de61a0cf87e95fca13dd196ea733",
+   "bytes": 22599,
+   "path": "data/raw/ins-info-firm/Info2-5_cathay_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_cathay_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=03374707",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "5054a512f883c1a3cdfc30c297eb3a530f2fd5799a19aee0ace539d4bfb89548",
+   "bytes": 21924,
+   "path": "data/raw/ins-info-firm/Info2-14_cathay_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_fubon_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=27935073",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "a0db0597410f48a4146e546af57bf7780fc3031033f01be5b565ade523e41092",
+   "bytes": 32123,
+   "path": "data/raw/ins-info-firm/Info2-1_fubon_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_fubon_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=27935073",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "e19a8acf4340cea4d93123eeaf66b8419456ff08f8fe430c71d54b342732322c",
+   "bytes": 127637,
+   "path": "data/raw/ins-info-firm/Info2-2_fubon_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_fubon_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=27935073",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "59fb3d7474fcca7523722a2db054a0a6e481df9c99c521befb339d536573ec47",
+   "bytes": 22775,
+   "path": "data/raw/ins-info-firm/Info2-5_fubon_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_fubon_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=27935073",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "49b39e4f0124ac45fac9e31a007b7291dc2b7761a4c18afe4223e4b6f952f951",
+   "bytes": 21922,
+   "path": "data/raw/ins-info-firm/Info2-14_fubon_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_nanshan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=11456006",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "c3566b59a4afae54b83a155551523d2b2e386f15c10d1adfd89ee1207176ec14",
+   "bytes": 32769,
+   "path": "data/raw/ins-info-firm/Info2-1_nanshan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_nanshan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=11456006",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "dbeb1dc8a4cbe4bdf357647ce5a2df0d1463ab523ad2e64a6d3f24143980f372",
+   "bytes": 128927,
+   "path": "data/raw/ins-info-firm/Info2-2_nanshan_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_nanshan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=11456006",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "baae2803a770cedfd60ee6fbf03b6db93b8c5d17fef54785bb06216aff5f77d7",
+   "bytes": 22859,
+   "path": "data/raw/ins-info-firm/Info2-5_nanshan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_nanshan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=11456006",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "548febb39f95fb087b370f5bc4d7ca51dfd7ba59d7974ff526e5ca398b2705fb",
+   "bytes": 22064,
+   "path": "data/raw/ins-info-firm/Info2-14_nanshan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_kgi_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=03434016",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "526e03579433657793bebc5dcebe5d3eeacdab597bb02e0b97455e6e138c700f",
+   "bytes": 31597,
+   "path": "data/raw/ins-info-firm/Info2-1_kgi_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_kgi_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=03434016",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "f91c9caefef4e8e02284a9ae689be9f8e1bdbd86d0ac33c77ca2ca1e80450fc4",
+   "bytes": 127646,
+   "path": "data/raw/ins-info-firm/Info2-2_kgi_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_kgi_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=03434016",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "3e96c7d519b727a9889cdb4b2652ac177027efd7ba5a1bb5f81b8301fea2eedf",
+   "bytes": 22315,
+   "path": "data/raw/ins-info-firm/Info2-5_kgi_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_kgi_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=03434016",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "db2933f494990baba934dc7bd87ada0d62178c44a7240ae818e226a290ecbb25",
+   "bytes": 21638,
+   "path": "data/raw/ins-info-firm/Info2-14_kgi_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_taiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=03557017",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "170ec37bb789c5b438acd0d4bbdd5198c9a19607056f6eb3600a75bd269ac359",
+   "bytes": 31985,
+   "path": "data/raw/ins-info-firm/Info2-1_taiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_taiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=03557017",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "cb23a74ac92a06a5bcc18e6f7ba6ac17d7550ebe10d6f7db17b5fb0ed3064797",
+   "bytes": 129762,
+   "path": "data/raw/ins-info-firm/Info2-2_taiwan_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_taiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=03557017",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "c5ed88d545dbfc9ec9433e451308accafbeb86b3ffb540997de8565336bab16b",
+   "bytes": 22659,
+   "path": "data/raw/ins-info-firm/Info2-5_taiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_taiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=03557017",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "417733d8b9f6761d216aa7a074e6608132d0aa63add655bfe6c19be552b20f14",
+   "bytes": 21988,
+   "path": "data/raw/ins-info-firm/Info2-14_taiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_shinkong_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=70789634",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "6c691a5839ffd6f814345fb22707f470a9150c2d90ed29c8395aa5b9499be35e",
+   "bytes": 31415,
+   "path": "data/raw/ins-info-firm/Info2-1_shinkong_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_shinkong_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=70789634",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "551eb1a4ad38b3c597048ff3215d05bcaad0cd2f5966a2a8d98c0ad744e11d63",
+   "bytes": 125963,
+   "path": "data/raw/ins-info-firm/Info2-2_shinkong_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_shinkong_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=70789634",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "9d7b722729ab8ad2b8854dc77e38820b0857045a3e0699af4fd6620230459d5b",
+   "bytes": 22628,
+   "path": "data/raw/ins-info-firm/Info2-5_shinkong_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_shinkong_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=70789634",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "bacba829ded239968d5e41359aad8286449ab2de11230dc0de4ab235b5a3afac",
+   "bytes": 21924,
+   "path": "data/raw/ins-info-firm/Info2-14_shinkong_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_shinkong_life_pre2026",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=03458902",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "67f795dc86472f7eca73da251435bf14a4c7f06396d5160e22245edfe0257aa3",
+   "bytes": 39259,
+   "path": "data/raw/ins-info-firm/Info2-1_shinkong_life_pre2026_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_shinkong_life_pre2026",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=03458902",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "4405d4d10b30173db647938f7cdf0ce216ddc471fcab4e8498cac6d4a7fccc87",
+   "bytes": 125548,
+   "path": "data/raw/ins-info-firm/Info2-2_shinkong_life_pre2026_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_shinkong_life_pre2026",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=03458902",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "20512a7dd1b1bcc2bb09532f464f30f6b9320215aa435c620ad2c929b97d554d",
+   "bytes": 26543,
+   "path": "data/raw/ins-info-firm/Info2-5_shinkong_life_pre2026_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_shinkong_life_pre2026",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=03458902",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "63d9b53884910bb35823dc142756785a6f375c087ddcdcdbaf4ecec685df0fe2",
+   "bytes": 20050,
+   "path": "data/raw/ins-info-firm/Info2-14_shinkong_life_pre2026_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_banktaiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=28428384",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "2ca36ee14fe5a9e93749452bee3e629474ff4497bfa7a2b3de3963602cb42086",
+   "bytes": 30932,
+   "path": "data/raw/ins-info-firm/Info2-1_banktaiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_banktaiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=28428384",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "d2e641fe3c47dee71a44b6f80a73a71ba78f17e2bb379f98fe0692b08df8df3e",
+   "bytes": 125949,
+   "path": "data/raw/ins-info-firm/Info2-2_banktaiwan_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_banktaiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=28428384",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "36414c675e55f38866ad123e5f41f2b8d3f46e0e91b48a41b84c40c66a5d8a6d",
+   "bytes": 22305,
+   "path": "data/raw/ins-info-firm/Info2-5_banktaiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_banktaiwan_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=28428384",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "771d43f2c52bd1076f50583b90c7d6e3d741291b8fdc1e1903bc3f8753713b5f",
+   "bytes": 21636,
+   "path": "data/raw/ins-info-firm/Info2-14_banktaiwan_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_mercuries_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=84443471",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "cd94774a10d703e168a8a8d0033883303d2975e2dada840d93736f2ec0855c38",
+   "bytes": 32387,
+   "path": "data/raw/ins-info-firm/Info2-1_mercuries_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_mercuries_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=84443471",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "053e884ead455ec61e88b696b68acff6e7f7e55002e3ce0005af362d0a81f7eb",
+   "bytes": 131030,
+   "path": "data/raw/ins-info-firm/Info2-2_mercuries_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_mercuries_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=84443471",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "083322aec6d0e15f99538a5c6af05e23ab8a0ee43eb036c189eb05a9f4caeafc",
+   "bytes": 22968,
+   "path": "data/raw/ins-info-firm/Info2-5_mercuries_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_mercuries_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=84443471",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "ba84ad792bbc95b076677928ee0e050c8d84af12649d037d87c59b9fcb3ed068",
+   "bytes": 21674,
+   "path": "data/raw/ins-info-firm/Info2-14_mercuries_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_hontai_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=84894313",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "553f10c51cd6291d9cc0b7bb88f3db9ce552590e1f830ea677b8310428f3ba6b",
+   "bytes": 31763,
+   "path": "data/raw/ins-info-firm/Info2-1_hontai_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_hontai_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=84894313",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "a55cf74b71db52388a9ac8f17946852fccbb769512a29ba83ed70580c6df06b3",
+   "bytes": 124584,
+   "path": "data/raw/ins-info-firm/Info2-2_hontai_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_hontai_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=84894313",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "5315133e59808aaed8de61620fcff674d7807835bb897be94f092a3d40d38b2d",
+   "bytes": 22302,
+   "path": "data/raw/ins-info-firm/Info2-5_hontai_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_hontai_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=84894313",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "f0f92abf732f2c4094882fc6d85fe683493fe8ac8e8db55b6fb1a2538c7d2d8a",
+   "bytes": 21633,
+   "path": "data/raw/ins-info-firm/Info2-14_hontai_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-1_transglobe_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-1.aspx?UID=70817744",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "9363266e52a86a41bd1ca0d5f279037686a9c9732a4746f1a674c930f38615e2",
+   "bytes": 31226,
+   "path": "data/raw/ins-info-firm/Info2-1_transglobe_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-2_transglobe_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-2.aspx?UID=70817744",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "693df330a6d3979d0f45b99aa49ddaafc1230ac83723694bd84d0bd8c0573276",
+   "bytes": 123511,
+   "path": "data/raw/ins-info-firm/Info2-2_transglobe_life_20260910-2.html"
+  },
+  {
+   "name": "Info2-5_transglobe_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-5.aspx?UID=70817744",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "c31f26cf0a513a62c6873e61100746d4de28c0b6aabbc5908e6829bf05d63c06",
+   "bytes": 22311,
+   "path": "data/raw/ins-info-firm/Info2-5_transglobe_life_20260910-3.html"
+  },
+  {
+   "name": "Info2-14_transglobe_life",
+   "url": "https://ins-info.ib.gov.tw/customer/Info2-14.aspx?UID=70817744",
+   "needs_relay": true,
+   "status": "written",
+   "sha256": "a23279ea807f52029b7cbe8567102a5b909bc980477d99386991cd9f9f71ee6f",
+   "bytes": 21636,
+   "path": "data/raw/ins-info-firm/Info2-14_transglobe_life_20260910-3.html"
+  }
+ ],
+ "summary": {
+  "written": 44,
+  "unchanged": 14,
+  "unavailable": 0
+ }
+}

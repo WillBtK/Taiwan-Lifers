@@ -1,0 +1,1684 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head id="ctl00_Head1"><title>
+	保險業公開資訊觀測站 - 保險資訊公開查詢 > 單一查詢 > 資產負債表
+</title><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link href="/assets/img/favicon.ico" rel="shortcut icon" type="image/x-icon" /><link href="/assets/css/bootstrap-3.3.6.min.css" rel="stylesheet" /><link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick.css" /><link rel="stylesheet" type="text/css" href="/assets/js/slick/slick/slick-theme.css" /><link href="/assets/css/main.css?v1.1" rel="stylesheet" />
+    <script type="text/javascript">
+
+        var _gaq = _gaq || [];
+        _gaq.push(['_setAccount', 'UA-27907866-1']);
+        _gaq.push(['_trackPageview']);
+
+        (function () {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+
+</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-119881418-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-119881418-1');
+</script>
+
+    
+</head>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+ 
+<script language=javascript >
+
+
+    function prep() {
+        //alert('go back');
+        history.go(-1);
+        //window.location.href = "default.aspx"
+    }
+    //-------------------
+    //      有問題
+    //-------------------
+    function postData(url) {
+        document.forms[0].action = url;
+        document.forms[0].submit();
+    }
+
+    function sendURL(url) {
+        window.location = url;
+    }
+
+    function setInsuType(type) {
+        var idx = 0;
+        if (type == "A")
+            idx = 0;
+        else if (type == "產險")
+            idx = 1;
+        else if (type == "壽險")
+            idx = 2;
+
+        //document.getElementById("insurancetype").selectedIndex = idx;
+        document.getElementById('insurancetype').options(idx).selected = true;
+    }
+
+</script>
+
+<body>
+<noscript><div style="z-index: 99999;color: black;background: #fff;right: 0;top: 0;width:100%;padding: 10px;">您的瀏覽器不支援JavaScript語法，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript功能</div></noscript>
+    <form name="aspnetForm" method="post" action="Info2-2.aspx?UID=27935073" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="FAE5C337" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+</div>
+    <a href="#C" id="gotocenter" title="跳到主要內容" tabindex="1" class="sr-only sr-only-focusable">跳到主要內容</a>
+
+    <div class="app">
+        <!--最外層包裝 開始 -->
+        <!-- HEADER -->
+        <header class="home">
+            <div class="container">
+                <div class="header-wrapper">
+                    <div class="row">
+                        <div class="col-md-3 col-xs-8 logo">
+                            <a href="/index.aspx">
+                                <h1>
+                                    <img src="/assets/img/logo.gif" alt="保險業公開資訊網站" /></h1>
+                            </a>
+                        </div>
+
+                        <div class="col-md-9 col-xs-4">
+                            <div class="menu-mobile">
+                                <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" target="_blank">
+								搜尋
+                                    <img src="assets/img/search-icon.svg" alt="搜尋" /><span style="display:none">Search</span>
+                                </a>
+
+                                <a href="#" onclick="openMobileMenu()" title="選單">
+                                    選單
+                                </a>
+                            </div>
+
+                            <ul class="top-nav">
+                                <li>
+                                    <a href="#U" accesskey="U" name="U" title="上方區塊" class="accesskey">:::</a>
+                                    <a href="/index.aspx">
+                                        <img src="/assets/img/nav01.svg" width="20" alt="" />
+                                        回首頁
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/customer/sitemap.html">
+                                        <img src="/assets/img/nav02.svg" width="20" alt="" />
+                                        網站導覽
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)">
+                                        <img src="/assets/img/nav03.svg" width="20" alt="" />
+                                        常見問題
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)">
+                                        <img src="/assets/img/nav04.svg" width="20" alt="" />
+                                        意見信箱
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/FSC/sales/login.aspx">
+                                        <img src="/assets/img/nav05.svg" width="20" alt="" />
+                                        業者登入
+                                    </a>
+                                </li>
+
+                                <li class="last">
+                                    <a href="javascript:;" class="font-sm">
+                                        <span>小</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-md">
+                                        <span>中</span>
+                                    </a>
+                                    <a href="javascript:;" class="font-lg">
+                                        <span>大</span>
+                                    </a>
+                                    <a href="https://cse.google.com/cse?q=&x=12&y=14&cx=008155887231287897481%3Aghdoakum-vk" title="搜尋(另開視窗)" target="_blank" class="search">
+                                        <i class="fa fa-search">
+                                        </i>搜尋
+                                    </a>
+                                    <!--
+                                    <form id="cse-search-box" target="_blank" action="https://www.google.com/cse"  rel="noopener noreferrer">
+                                    <span class="search">全文檢索
+                              
+                                            <input type="text" name="q" id="textfield" />
+                                            <input type="image" src="images/srch.gif" width="17" height="18" style="float:inherit" alt="搜尋" />
+                                            <input type="hidden" value="008155887231287897481:ghdoakum-vk" name="cx" />
+                                
+                                    </span>
+                                    </form>
+                                    -->
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- LEFT SIDEBAR -->
+        <div class="left-sidebar text-center">
+            <a href="/customer/accountquery.aspx">
+                <div class="wrap-option">
+                    <div class="img-01">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>統計查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="http://insprod.tii.org.tw/database/insurance/index.asp" target="_blank" title="財團法人保險事業發展中心保險商品查詢(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-02">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>財團法人保險事業發展中心 保險商品查詢</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0" target="_blank" title="政策法規資訊(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-03">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>政策法規資訊</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+
+            <a href="https://rm.ib.gov.tw/Pages/index.aspx" target="_blank" title="教育宣導(另開視窗)">
+                <div class="wrap-option">
+                    <div class="img-04">
+                        <div class="circle-wrap"></div>
+                    </div>
+                    <div class="hover-yellow">
+                        <div>教育宣導</div>
+                    </div>
+                    <div class="bubble-shadow"></div>
+                </div>
+            </a>
+        </div>
+
+        <section class="slick-banner  page">
+            <div class="wrapper" style="background: url('/assets/img/banner.jpg') no-repeat center center"></div>
+        </section>
+
+        <!-- MOBILE MENU -->
+        <div class="overlay-menu hide">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeMobileMenu()">&times;
+            </a>
+
+            <div class="overlay-content">
+                <!-- <div class="icon text-left">
+                <a href="">網站導覽</a> | <a href="">EN</a> |
+                <a href=""><i class="fa fa-search"></i></a>
+              </div>
+
+              <div class="icon text-left">
+                <a href="">常見問答</a> | <a href="">雙語詞彙</a>
+              </div> -->
+
+                <div class="mobile-nav text-left">
+                    <ul>
+                        <li><a href="/index.aspx"" class="overlink">回首頁</a></li>
+                        <li><a href="/customer/sitemap.html" class="overlink">網站導覽</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/FAQF/FAQF01001.aspx" target="_blank" title="常見問題(另開視窗)" class="overlink">常見問題</a></li>
+                        <li><a href="https://fscmail.fsc.gov.tw/swsfront35/SWSF/SWSF01014.aspx" target="_blank" title="意見信箱(另開視窗)" class="overlink">意見信箱</a></li>
+                        <li><a href="/FSC/sales/login.aspx" class="overlink">業者登入</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- END OF HEADER -->
+
+       <!-- <div id="MENU">
+            <ul>
+                <li class="c"><a href="announceinfo.aspx"> 
+                    保險業資訊公開</a>  </li>
+                <li><a href="https://www.ib.gov.tw/ch/home.jsp?id=3&parentpath=0">
+                    政策法規資訊</a></li>
+                <li><a href="https://rm.ib.gov.tw/Pages/index.aspx">
+                    教育宣導</a></li>
+                    <li><a href="accountquery.aspx">
+                    統計查詢</a></li>
+                <li><a href="http://insprod.tii.org.tw/database/insurance/index.asp">
+                    財團法人保險事業發展中心保險商品查詢</a></li>
+            </ul>
+        </div>-->
+
+        <section class="page">
+            <div class="bg-gradient">
+                <div class="container">
+                
+                <div class="row">
+                    <div class="col-md-2 bg-gradient-yellow"></div>
+
+                    <div class="col-md-10 detail">
+                        <a href="#C" accesskey="C" name="C" class="accesskey-content02" title="中央內容區塊">:::</a>
+                                    
+                            <!--內容 開始-->
+                            
+
+
+    <div class="row text-left breadcrumbs">
+        <div class="col-md-12">
+            <a id="ctl00_MainContent_HyperLink2" href="../index.aspx">首頁</a>
+            /
+            <a id="ctl00_MainContent_HyperLink3" href="announceinfo.aspx">保險資訊公開查詢</a>
+            /
+            <a id="ctl00_MainContent_HyperLink1" href="announceinfo.aspx">單一查詢</a>
+            / 
+            <a id="A1" href="life.aspx?UID=27935073">富邦人壽保險股份有限公司</a>
+            
+                        / 資產負債表
+        </div>
+    </div>
+
+    <div class="row page-title">
+        <div class="col-md-12">
+            <h2><span id="ctl00_MainContent_lbCompanyName">富邦人壽保險股份有限公司</span>
+            - 資訊公開說明文件</h2>
+        </div>
+    </div>
+
+    <div class="row content">
+        <div class="col-md-12">財務狀況 - 資產負債表</div>
+    </div>
+
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="">
+        <tr>
+            <td valign="top" class="contentbg">
+                <div id="contentbox">
+                    <div id="form_date">
+                        <span id="ctl00_MainContent_lblQyDate">資料日期：中華民國115年8月</span></br>單位：新臺幣仟元
+                    </div>
+
+                     <div id="ctl00_MainContent_Panel2">
+	
+                        <div class="title">
+                            依國際會計準則(IFRSs)編製之資產負債表(自民國115年第1季起適用)      
+                        </div>
+                        <div>
+		<table class="table table-bordered" cellspacing="1" summary="依國際會計準則(IFRSs)編製之資產負債表" border="0" id="ctl00_MainContent_GridView4" style="width:100%;">
+			<tr class="info">
+				<th scope="col" style="width:5%;">列號</th><th scope="col" style="width:10%;">科目代碼</th><th scope="col" style="width:35%;">項目</th><th scope="col">115年度第2季金額</th>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        1
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        資產
+                                    </td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        2
+                                    </td><td>
+                                        11000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;現金及約當現金
+                                    </td><td align="right" style="width:12%;">328,977,151</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        3
+                                    </td><td>
+                                        12000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;應收款項
+                                    </td><td align="right" style="width:12%;">106,557,020</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        4
+                                    </td><td>
+                                        12600
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;本期所得稅資產
+                                    </td><td align="right" style="width:12%;">22,241,543</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        5
+                                    </td><td>
+                                        13000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;待出售資產
+                                    </td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        6
+                                    </td><td>
+                                        14110
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;透過損益按公允價值衡量之金融資產
+                                    </td><td align="right" style="width:12%;">518,483,125</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        7
+                                    </td><td>
+                                        14130
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;避險之金融資產
+                                    </td><td align="right" style="width:12%;">75,099</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        8
+                                    </td><td>
+                                        14145
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;按攤銷後成本衡量之金融資產
+                                    </td><td align="right" style="width:12%;">2,297,502,432</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        9
+                                    </td><td>
+                                        14150
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;採用權益法之投資
+                                    </td><td align="right" style="width:12%;">26,444,378</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        10
+                                    </td><td>
+                                        14180
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他金融資產
+                                    </td><td align="right" style="width:12%;">5,497,195</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        11
+                                    </td><td>
+                                        14190
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;透過其他綜合損益按公允價值衡量之金融資產
+                                    </td><td align="right" style="width:12%;">2,097,390,089</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        12
+                                    </td><td>
+                                        14200
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;投資性不動產
+                                    </td><td align="right" style="width:12%;">318,941,911</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        13
+                                    </td><td>
+                                        14300
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;放款
+                                    </td><td align="right" style="width:12%;">213,542,948</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        14
+                                    </td><td>
+                                        15400
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;保險合約資產
+                                    </td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        15
+                                    </td><td>
+                                        15500
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;再保險合約資產
+                                    </td><td align="right" style="width:12%;">37,615,132</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        16
+                                    </td><td>
+                                        16000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;不動產及設備
+                                    </td><td align="right" style="width:12%;">29,938,341</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        17
+                                    </td><td>
+                                        16700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;使用權資產
+                                    </td><td align="right" style="width:12%;">5,788,168</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        18
+                                    </td><td>
+                                        17000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;無形資產
+                                    </td><td align="right" style="width:12%;">4,443,184</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        19
+                                    </td><td>
+                                        17800
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅資產
+                                    </td><td align="right" style="width:12%;">41,863,794</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        20
+                                    </td><td>
+                                        18000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他資產
+                                    </td><td align="right" style="width:12%;">27,929,606</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        21
+                                    </td><td>
+                                        18900
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;分離帳戶保險商品資產
+                                    </td><td align="right" style="width:12%;">521,611,679</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        22
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        資產總額
+                                    </td><td align="right" style="width:12%;">6,604,842,795</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        23
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債
+                                    </td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        24
+                                    </td><td>
+                                        21000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;應付款項
+                                    </td><td align="right" style="width:12%;">55,954,928</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        25
+                                    </td><td>
+                                        21700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;本期所得稅負債
+                                    </td><td align="right" style="width:12%;">17,696,607</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        26
+                                    </td><td>
+                                        22000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;與待出售資產直接相關之負債
+                                    </td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        27
+                                    </td><td>
+                                        23100
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;短期債務
+                                    </td><td align="right" style="width:12%;">252,377</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        28
+                                    </td><td>
+                                        23200
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;透過損益按公允價值衡量之金融負債
+                                    </td><td align="right" style="width:12%;">224,816,086</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        29
+                                    </td><td>
+                                        23300
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;避險之金融負債
+                                    </td><td align="right" style="width:12%;">5,894,988</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        30
+                                    </td><td>
+                                        23401
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;按攤銷後成本衡量之金融負債
+                                    </td><td align="right" style="width:12%;">143,354,765</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        31
+                                    </td><td>
+                                        23500
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;應付債券
+                                    </td><td align="right" style="width:12%;">249,362,614</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        32
+                                    </td><td>
+                                        23600
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;特別股負債
+                                    </td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        33
+                                    </td><td>
+                                        23700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他金融負債
+                                    </td><td align="right" style="width:12%;">4,859,726</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        34
+                                    </td><td>
+                                        23800
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;租賃負債
+                                    </td><td align="right" style="width:12%;">16,733,100</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        35
+                                    </td><td>
+                                        24101
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;保險合約負債
+                                    </td><td align="right" style="width:12%;">4,678,571,755</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        36
+                                    </td><td>
+                                        24201
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;再保險合約負債
+                                    </td><td align="right" style="width:12%;">3,526,955</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        37
+                                    </td><td>
+                                        25000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他負債
+                                    </td><td align="right" style="width:12%;">268,454,232</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        38
+                                    </td><td>
+                                        27000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;負債準備
+                                    </td><td align="right" style="width:12%;">5,666,603</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        39
+                                    </td><td>
+                                        28000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅負債
+                                    </td><td align="right" style="width:12%;">38,765,033</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        40
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債總額
+                                    </td><td align="right" style="width:12%;">5,713,909,769</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        41
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        歸屬於母公司業主之權益
+                                    </td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        42
+                                    </td><td>
+                                        31000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;股本
+                                    </td><td align="right" style="width:12%;">118,420,450</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        43
+                                    </td><td>
+                                        32000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;資本公積
+                                    </td><td align="right" style="width:12%;">30,973,704</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        44
+                                    </td><td>
+                                        33000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;保留盈餘
+                                    </td><td align="right" style="width:12%;">696,274,501</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        45
+                                    </td><td>
+                                        34000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他權益
+                                    </td><td align="right" style="width:12%;">37,713,263</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        46
+                                    </td><td>
+                                        35000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;庫藏股票
+                                    </td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        47
+                                    </td><td>
+                                        36000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;非控制權益
+                                    </td><td align="right" style="width:12%;">7,551,108</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        48
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        權益總計
+                                    </td><td align="right" style="width:12%;">890,933,026</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        49
+                                    </td><td>
+                                        MEMO
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;附註說明
+                                    </td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        50
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債及權益總計
+                                    </td><td align="right" style="width:12%;">6,604,842,795</td>
+			</tr>
+		</table>
+	</div>
+
+                        <div class="memo">
+                            <span id="ctl00_MainContent_Label5" class="info2"><span class='brown'>※115年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                            <span id="ctl00_MainContent_Label6" class="info2"></span>
+                            <span id="ctl00_MainContent_Label7" class="info2"></span>
+                            <span id="ctl00_MainContent_Label8" class="info2"></span>
+                            <p>
+                                <br />
+                                <br />
+                                <span class="brown">※附註：</span><br />
+                                保險業財務報告編製係依據「保險業財務報告編製準則」第7條編製合併財務報告，若無子公司者則編製個別財務報告。
+                            </p>
+                        </div>
+                        <br />
+                        
+                    
+</div>
+
+
+
+
+
+                    <div class="title">
+                        依國際會計準則(IFRSs)編製之資產負債表(自民國110年第1季起適用)      
+                    </div>
+                    <div>
+	<table class="table table-bordered" cellspacing="1" summary="資產負債表" border="0" id="ctl00_MainContent_GridView3" style="width:100%;">
+		<tr class="info">
+			<th scope="col" style="width:5%;">列號</th><th scope="col" style="width:10%;">科目代碼</th><th scope="col" style="width:35%;">項目</th><th scope="col">114年度金額</th><th scope="col">113年度金額</th><th scope="col">112年度金額</th><th scope="col">110年度金額</th>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    1
+                                </td><td>
+                                    
+                                </td><td>
+                                    資產
+                                </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    2
+                                </td><td>
+                                    11000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;現金及約當現金
+                                </td><td align="right" style="width:12%;">390,665,554</td><td align="right" style="width:12%;">297,637,981</td><td align="right" style="width:12%;">229,178,820</td><td align="right" style="width:12%;">235,422,394</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    3
+                                </td><td>
+                                    12000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  應收款項
+                                </td><td align="right" style="width:12%;">73,920,887</td><td align="right" style="width:12%;">82,208,900</td><td align="right" style="width:12%;">45,520,223</td><td align="right" style="width:12%;">57,862,081</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    4
+                                </td><td>
+                                    12600
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp; 本期所得稅資產
+                                </td><td align="right" style="width:12%;">18,390,508</td><td align="right" style="width:12%;">14,206,639</td><td align="right" style="width:12%;">15,426,885</td><td align="right" style="width:12%;">4,320,470</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    5
+                                </td><td>
+                                    13000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  待出售資產
+                                </td><td align="right" style="width:12%;">318,190</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    6
+                                </td><td>
+                                    14110
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  透過損益按公允價值衡量之金融資產
+                                </td><td align="right" style="width:12%;">1,475,479,571</td><td align="right" style="width:12%;">1,577,511,050</td><td align="right" style="width:12%;">1,479,533,828</td><td align="right" style="width:12%;">1,416,689,678</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    7
+                                </td><td>
+                                    14130
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  避險之金融資產
+                                </td><td align="right" style="width:12%;">694,319</td><td align="right" style="width:12%;">318,070</td><td align="right" style="width:12%;">1,700,227</td><td align="right" style="width:12%;">518,968</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    8
+                                </td><td>
+                                    14145
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  按攤銷後成本衡量之金融資產
+                                </td><td align="right" style="width:12%;">2,751,588,097</td><td align="right" style="width:12%;">2,794,981,945</td><td align="right" style="width:12%;">2,631,531,197</td><td align="right" style="width:12%;">2,102,514,908</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    9
+                                </td><td>
+                                    14150
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  採用權益法之投資
+                                </td><td align="right" style="width:12%;">26,329,880</td><td align="right" style="width:12%;">26,502,083</td><td align="right" style="width:12%;">25,934,805</td><td align="right" style="width:12%;">17,918,530</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    10
+                                </td><td>
+                                    14180
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  其他金融資產
+                                </td><td align="right" style="width:12%;">5,405,775</td><td align="right" style="width:12%;">3,375,533</td><td align="right" style="width:12%;">3,155,809</td><td align="right" style="width:12%;">2,835,134</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    11
+                                </td><td>
+                                    14190
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  透過其他綜合損益按公允價值衡量之金融資產
+                                </td><td align="right" style="width:12%;">449,749,057</td><td align="right" style="width:12%;">277,074,521</td><td align="right" style="width:12%;">274,877,549</td><td align="right" style="width:12%;">718,819,567</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    12
+                                </td><td>
+                                    14200
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  投資性不動產
+                                </td><td align="right" style="width:12%;">313,477,153</td><td align="right" style="width:12%;">299,713,892</td><td align="right" style="width:12%;">302,776,860</td><td align="right" style="width:12%;">302,354,370</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    13
+                                </td><td>
+                                    14300
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;  放款
+                                </td><td align="right" style="width:12%;">272,962,798</td><td align="right" style="width:12%;">224,196,305</td><td align="right" style="width:12%;">230,307,001</td><td align="right" style="width:12%;">269,652,788</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    14
+                                </td><td>
+                                    15000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;再保險合約資產
+                                </td><td align="right" style="width:12%;">2,961,199</td><td align="right" style="width:12%;">2,644,306</td><td align="right" style="width:12%;">3,911,761</td><td align="right" style="width:12%;">3,517,595</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    15
+                                </td><td>
+                                    16000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;不動產及設備
+                                </td><td align="right" style="width:12%;">30,013,484</td><td align="right" style="width:12%;">24,449,870</td><td align="right" style="width:12%;">22,347,035</td><td align="right" style="width:12%;">19,356,488</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    16
+                                </td><td>
+                                    16700
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;使用權資產
+                                </td><td align="right" style="width:12%;">5,888,374</td><td align="right" style="width:12%;">6,048,494</td><td align="right" style="width:12%;">5,101,656</td><td align="right" style="width:12%;">1,668,292</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    17
+                                </td><td>
+                                    17000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;無形資產
+                                </td><td align="right" style="width:12%;">4,806,173</td><td align="right" style="width:12%;">4,895,425</td><td align="right" style="width:12%;">5,424,926</td><td align="right" style="width:12%;">5,539,674</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    18
+                                </td><td>
+                                    17800
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅資產
+                                </td><td align="right" style="width:12%;">39,889,768</td><td align="right" style="width:12%;">45,525,058</td><td align="right" style="width:12%;">37,136,841</td><td align="right" style="width:12%;">28,627,289</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    19
+                                </td><td>
+                                    18000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;其他資產
+                                </td><td align="right" style="width:12%;">30,933,474</td><td align="right" style="width:12%;">32,533,005</td><td align="right" style="width:12%;">27,149,442</td><td align="right" style="width:12%;">25,952,299</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    20
+                                </td><td>
+                                    18900
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;分離帳戶保險商品資產
+                                </td><td align="right" style="width:12%;">495,230,367</td><td align="right" style="width:12%;">490,170,264</td><td align="right" style="width:12%;">471,079,045</td><td align="right" style="width:12%;">497,837,270</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    21
+                                </td><td>
+                                    
+                                </td><td>
+                                    資產總額
+                                </td><td align="right" style="width:12%;">6,388,704,628</td><td align="right" style="width:12%;">6,203,993,341</td><td align="right" style="width:12%;">5,812,093,910</td><td align="right" style="width:12%;">5,711,407,795</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    22
+                                </td><td>
+                                    
+                                </td><td>
+                                    負債
+                                </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    23
+                                </td><td>
+                                    21000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;應付款項
+                                </td><td align="right" style="width:12%;">96,537,359</td><td align="right" style="width:12%;">76,722,801</td><td align="right" style="width:12%;">53,050,204</td><td align="right" style="width:12%;">83,535,222</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    24
+                                </td><td>
+                                    21700
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp; 本期所得稅負債
+                                </td><td align="right" style="width:12%;">12,378,369</td><td align="right" style="width:12%;">4,850,536</td><td align="right" style="width:12%;">773,493</td><td align="right" style="width:12%;">12,599,442</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    25
+                                </td><td>
+                                    22000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;與待出售資產直接相關之負債
+                                </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    26
+                                </td><td>
+                                    23100
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;短期債務
+                                </td><td align="right" style="width:12%;">252,411</td><td align="right" style="width:12%;">1,200,000</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    27
+                                </td><td>
+                                    23200
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;透過損益按公允價值衡量之金融負債
+                                </td><td align="right" style="width:12%;">14,738,927</td><td align="right" style="width:12%;">34,407,924</td><td align="right" style="width:12%;">1,583,171</td><td align="right" style="width:12%;">865,611</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    28
+                                </td><td>
+                                    23300
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;避險之金融負債
+                                </td><td align="right" style="width:12%;">2,927,924</td><td align="right" style="width:12%;">8,058,819</td><td align="right" style="width:12%;">678,293</td><td align="right" style="width:12%;">2,883,178</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    29
+                                </td><td>
+                                    23500
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;應付債券
+                                </td><td align="right" style="width:12%;">231,127,931</td><td align="right" style="width:12%;">153,553,649</td><td align="right" style="width:12%;">98,210,506</td><td align="right" style="width:12%;">66,436,709</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    30
+                                </td><td>
+                                    23600
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;特別股負債
+                                </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    31
+                                </td><td>
+                                    23700
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;其他金融負債
+                                </td><td align="right" style="width:12%;">4,859,528</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    32
+                                </td><td>
+                                    23800
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;租賃負債
+                                </td><td align="right" style="width:12%;">16,601,387</td><td align="right" style="width:12%;">16,722,541</td><td align="right" style="width:12%;">15,597,960</td><td align="right" style="width:12%;">15,911,554</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    33
+                                </td><td>
+                                    24000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;保險負債
+                                </td><td align="right" style="width:12%;">4,660,332,085</td><td align="right" style="width:12%;">4,683,758,163</td><td align="right" style="width:12%;">4,583,194,692</td><td align="right" style="width:12%;">4,360,000,545</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    34
+                                </td><td>
+                                    24800
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;具金融商品性質之保險契約準備
+                                </td><td align="right" style="width:12%;">3,305,190</td><td align="right" style="width:12%;">3,271,102</td><td align="right" style="width:12%;">3,430,964</td><td align="right" style="width:12%;">3,557,753</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    35
+                                </td><td>
+                                    24900
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;外匯價格變動準備
+                                </td><td align="right" style="width:12%;">142,124,635</td><td align="right" style="width:12%;">21,480,601</td><td align="right" style="width:12%;">9,176,335</td><td align="right" style="width:12%;">10,389,467</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    36
+                                </td><td>
+                                    25000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;其他負債
+                                </td><td align="right" style="width:12%;">11,994,940</td><td align="right" style="width:12%;">11,389,526</td><td align="right" style="width:12%;">19,437,524</td><td align="right" style="width:12%;">17,979,869</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    37
+                                </td><td>
+                                    26000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;分離帳戶保險商品負債
+                                </td><td align="right" style="width:12%;">511,655,173</td><td align="right" style="width:12%;">508,192,350</td><td align="right" style="width:12%;">489,097,634</td><td align="right" style="width:12%;">497,726,764</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    38
+                                </td><td>
+                                    27000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;負債準備
+                                </td><td align="right" style="width:12%;">9,373,932</td><td align="right" style="width:12%;">10,382,742</td><td align="right" style="width:12%;">11,568,991</td><td align="right" style="width:12%;">12,617,801</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    39
+                                </td><td>
+                                    28000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅負債
+                                </td><td align="right" style="width:12%;">33,333,131</td><td align="right" style="width:12%;">49,788,704</td><td align="right" style="width:12%;">28,081,327</td><td align="right" style="width:12%;">17,393,163</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    40
+                                </td><td>
+                                    
+                                </td><td>
+                                    負債總額
+                                </td><td align="right" style="width:12%;">5,751,542,922</td><td align="right" style="width:12%;">5,583,779,458</td><td align="right" style="width:12%;">5,313,881,094</td><td align="right" style="width:12%;">5,101,897,078</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    41
+                                </td><td>
+                                    
+                                </td><td>
+                                    歸屬於母公司業主之權益
+                                </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    42
+                                </td><td>
+                                    31000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;股本
+                                </td><td align="right" style="width:12%;">118,420,450</td><td align="right" style="width:12%;">118,420,450</td><td align="right" style="width:12%;">110,831,140</td><td align="right" style="width:12%;">110,831,140</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    43
+                                </td><td>
+                                    32000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;資本公積
+                                </td><td align="right" style="width:12%;">31,306,390</td><td align="right" style="width:12%;">31,391,336</td><td align="right" style="width:12%;">31,398,668</td><td align="right" style="width:12%;">31,195,960</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    44
+                                </td><td>
+                                    33000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;保留盈餘
+                                </td><td align="right" style="width:12%;">516,404,994</td><td align="right" style="width:12%;">468,566,692</td><td align="right" style="width:12%;">373,325,516</td><td align="right" style="width:12%;">287,551,881</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    45
+                                </td><td>
+                                    34000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;其他權益
+                                </td><td align="right" style="width:12%;">-35,729,853</td><td align="right" style="width:12%;">-4,530,896</td><td align="right" style="width:12%;">-23,517,187</td><td align="right" style="width:12%;">169,569,234</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    46
+                                </td><td>
+                                    35000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;庫藏股票
+                                </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    47
+                                </td><td>
+                                    36000
+                                </td><td>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;非控制權益
+                                </td><td align="right" style="width:12%;">6,759,725</td><td align="right" style="width:12%;">6,366,301</td><td align="right" style="width:12%;">6,174,679</td><td align="right" style="width:12%;">10,362,502</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    48
+                                </td><td>
+                                    
+                                </td><td>
+                                    權益總計
+                                </td><td align="right" style="width:12%;">637,161,706</td><td align="right" style="width:12%;">620,213,883</td><td align="right" style="width:12%;">498,212,816</td><td align="right" style="width:12%;">609,510,717</td>
+		</tr><tr class="tb3" align="left">
+			<td>
+                                    49
+                                </td><td>
+                                    
+                                </td><td>
+                                    負債及權益總計
+                                </td><td align="right" style="width:12%;">6,388,704,628</td><td align="right" style="width:12%;">6,203,993,341</td><td align="right" style="width:12%;">5,812,093,910</td><td align="right" style="width:12%;">5,711,407,795</td>
+		</tr>
+	</table>
+</div>
+
+                    <div class="memo">
+                        <span id="ctl00_MainContent_Label1" class="info2"><span class='brown'>※114年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_Label2" class="info2"><span class='brown'>※113年度備註：</span><pre title='年度備註'>1.本表係合併財務資訊。
+2.113年盈餘轉增資發行新股758,931千股，每股面額10元，計7,589,310千元。</pre></span>
+                        <span id="ctl00_MainContent_Label3" class="info2"><span class='brown'>※112年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                        <span id="ctl00_MainContent_Label4" class="info2"><span class='brown'>※110年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                        <p>
+                            <br />
+                            <span class="brown">※附註：</span><br />
+                            保險業財務報告編製係依據「保險業財務報告編製準則」第7條編製合併財務報告，若無子公司者則編製個別財務報告。
+                        </p>
+                    </div>
+                    <br />
+
+
+                    
+                    <div id="ctl00_MainContent_Panel1">
+	
+                        <div class="title">
+                            依國際會計準則(IFRSs)編製之資產負債表(自民國107年第1季起適用)      
+                        </div>
+                        <div>
+		<table class="table table-bordered" cellspacing="1" summary="依國際會計準則(IFRSs)編製之資產負債表" border="0" id="ctl00_MainContent_GridView2" style="width:100%;">
+			<tr class="info">
+				<th scope="col" style="width:5%;">列號</th><th scope="col" style="width:10%;">科目代碼</th><th scope="col" style="width:35%;">項目</th><th scope="col">109年度金額</th><th scope="col">108年度金額</th><th scope="col">107年度金額</th>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        1
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        資產
+                                    </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        2
+                                    </td><td>
+                                        11000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;現金及約當現金
+                                    </td><td align="right" style="width:12%;">297,203,814</td><td align="right" style="width:12%;">264,295,079</td><td align="right" style="width:12%;">203,487,765</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        3
+                                    </td><td>
+                                        12000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  應收款項
+                                    </td><td align="right" style="width:12%;">44,687,936</td><td align="right" style="width:12%;">43,883,841</td><td align="right" style="width:12%;">82,735,970</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        4
+                                    </td><td>
+                                        12600
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  當期所得稅資產
+                                    </td><td align="right" style="width:12%;">6,756,266</td><td align="right" style="width:12%;">6,357,923</td><td align="right" style="width:12%;">6,634,408</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        5
+                                    </td><td>
+                                        13000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  待出售資產
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        6
+                                    </td><td>
+                                        14110
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  透過損益按公允價值衡量之金融資產
+                                    </td><td align="right" style="width:12%;">1,213,883,099</td><td align="right" style="width:12%;">1,206,462,276</td><td align="right" style="width:12%;">739,830,615</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        7
+                                    </td><td>
+                                        14130
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  避險之金融資產
+                                    </td><td align="right" style="width:12%;">4,601,627</td><td align="right" style="width:12%;">1,533,382</td><td align="right" style="width:12%;">835,533</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        8
+                                    </td><td>
+                                        14146
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  按攤銷後成本衡量之金融資產
+                                    </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">1,787,231,276</td><td align="right" style="width:12%;">1,810,245,565</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        9
+                                    </td><td>
+                                        14151
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  採用權益法之投資
+                                    </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">12,615,409</td><td align="right" style="width:12%;">12,594,931</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        10
+                                    </td><td>
+                                        14180
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  其他金融資產
+                                    </td><td align="right" style="width:12%;">4,058,188</td><td align="right" style="width:12%;">8,167,873</td><td align="right" style="width:12%;">848,263</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        11
+                                    </td><td>
+                                        14190
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  透過其他綜合損益按公允價值衡量之金融資產
+                                    </td><td align="right" style="width:12%;">690,255,016</td><td align="right" style="width:12%;">521,129,377</td><td align="right" style="width:12%;">620,736,804</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        12
+                                    </td><td>
+                                        14200
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  投資性不動產
+                                    </td><td align="right" style="width:12%;">298,502,661</td><td align="right" style="width:12%;">243,069,329</td><td align="right" style="width:12%;">174,467,497</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        13
+                                    </td><td>
+                                        14300
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;  放款
+                                    </td><td align="right" style="width:12%;">281,250,241</td><td align="right" style="width:12%;">272,439,955</td><td align="right" style="width:12%;">259,068,322</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        14
+                                    </td><td>
+                                        15000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;再保險合約資產
+                                    </td><td align="right" style="width:12%;">2,909,835</td><td align="right" style="width:12%;">2,845,730</td><td align="right" style="width:12%;">2,251,433</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        15
+                                    </td><td>
+                                        16000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;不動產及設備
+                                    </td><td align="right" style="width:12%;">20,057,233</td><td align="right" style="width:12%;">19,764,668</td><td align="right" style="width:12%;">19,874,386</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        16
+                                    </td><td>
+                                        16700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;使用權資產
+                                    </td><td align="right" style="width:12%;">2,225,184</td><td align="right" style="width:12%;">2,530,243</td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        17
+                                    </td><td>
+                                        17000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;無形資產
+                                    </td><td align="right" style="width:12%;">6,172,921</td><td align="right" style="width:12%;">5,857,849</td><td align="right" style="width:12%;">6,273,687</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        18
+                                    </td><td>
+                                        17800
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅資產
+                                    </td><td align="right" style="width:12%;">25,196,645</td><td align="right" style="width:12%;">19,275,381</td><td align="right" style="width:12%;">17,129,695</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        19
+                                    </td><td>
+                                        18000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他資產
+                                    </td><td align="right" style="width:12%;">27,718,320</td><td align="right" style="width:12%;">27,116,394</td><td align="right" style="width:12%;">59,078,339</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        20
+                                    </td><td>
+                                        18900
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;分離帳戶保險商品資產
+                                    </td><td align="right" style="width:12%;">459,219,800</td><td align="right" style="width:12%;">412,745,904</td><td align="right" style="width:12%;">369,434,448</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        21
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        資產總額
+                                    </td><td align="right" style="width:12%;">5,317,443,245</td><td align="right" style="width:12%;">4,857,321,889</td><td align="right" style="width:12%;">4,385,527,661</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        22
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債
+                                    </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        23
+                                    </td><td>
+                                        21000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;應付款項
+                                    </td><td align="right" style="width:12%;">44,435,510</td><td align="right" style="width:12%;">51,871,487</td><td align="right" style="width:12%;">82,266,615</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        24
+                                    </td><td>
+                                        21700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;當期所得稅負債
+                                    </td><td align="right" style="width:12%;">6,523,774</td><td align="right" style="width:12%;">1,879,482</td><td align="right" style="width:12%;">960,320</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        25
+                                    </td><td>
+                                        22000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;與待出售資產直接相關之負債
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        26
+                                    </td><td>
+                                        23100
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;短期債務
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        27
+                                    </td><td>
+                                        23200
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;透過損益按公允價值衡量之金融負債
+                                    </td><td align="right" style="width:12%;">2,760,635</td><td align="right" style="width:12%;">878,709</td><td align="right" style="width:12%;">3,445,100</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        28
+                                    </td><td>
+                                        23300
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;避險之金融負債
+                                    </td><td align="right" style="width:12%;">31,398</td><td align="right" style="width:12%;">134,474</td><td align="right" style="width:12%;">771,545</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        29
+                                    </td><td>
+                                        23500
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;應付債券
+                                    </td><td align="right" style="width:12%;">64,803,584</td><td align="right" style="width:12%;">64,451,152</td><td align="right" style="width:12%;">63,115,172</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        30
+                                    </td><td>
+                                        23600
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;特別股負債
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        31
+                                    </td><td>
+                                        23700
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他金融負債
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        32
+                                    </td><td>
+                                        23800
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;租賃負債
+                                    </td><td align="right" style="width:12%;">16,740,481</td><td align="right" style="width:12%;">17,469,382</td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        33
+                                    </td><td>
+                                        24000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;保險負債
+                                    </td><td align="right" style="width:12%;">4,166,120,717</td><td align="right" style="width:12%;">3,895,953,698</td><td align="right" style="width:12%;">3,608,933,882</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        34
+                                    </td><td>
+                                        24800
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;具金融商品性質之保險契約準備
+                                    </td><td align="right" style="width:12%;">3,448,657</td><td align="right" style="width:12%;">3,591,736</td><td align="right" style="width:12%;">3,523,635</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        35
+                                    </td><td>
+                                        24900
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;外匯價格變動準備
+                                    </td><td align="right" style="width:12%;">8,481,833</td><td align="right" style="width:12%;">13,273,010</td><td align="right" style="width:12%;">8,337,666</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        36
+                                    </td><td>
+                                        25000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他負債
+                                    </td><td align="right" style="width:12%;">17,196,929</td><td align="right" style="width:12%;">22,882,433</td><td align="right" style="width:12%;">16,438,000</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        37
+                                    </td><td>
+                                        26000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;分離帳戶保險商品負債
+                                    </td><td align="right" style="width:12%;">452,878,316</td><td align="right" style="width:12%;">408,361,041</td><td align="right" style="width:12%;">369,845,687</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        38
+                                    </td><td>
+                                        27000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;負債準備
+                                    </td><td align="right" style="width:12%;">13,523,911</td><td align="right" style="width:12%;">13,782,880</td><td align="right" style="width:12%;">13,506,839</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        39
+                                    </td><td>
+                                        28000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;遞延所得稅負債
+                                    </td><td align="right" style="width:12%;">22,360,011</td><td align="right" style="width:12%;">13,644,998</td><td align="right" style="width:12%;">4,134,917</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        40
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債總額
+                                    </td><td align="right" style="width:12%;">4,819,305,756</td><td align="right" style="width:12%;">4,508,174,482</td><td align="right" style="width:12%;">4,175,279,378</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        41
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        歸屬於母公司業主之權益
+                                    </td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td><td align="right" style="width:12%;">&nbsp;</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        42
+                                    </td><td>
+                                        31000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;股本
+                                    </td><td align="right" style="width:12%;">110,831,140</td><td align="right" style="width:12%;">110,831,140</td><td align="right" style="width:12%;">110,831,140</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        43
+                                    </td><td>
+                                        32000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;資本公積
+                                    </td><td align="right" style="width:12%;">29,895,752</td><td align="right" style="width:12%;">29,572,737</td><td align="right" style="width:12%;">29,530,619</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        44
+                                    </td><td>
+                                        33000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;保留盈餘
+                                    </td><td align="right" style="width:12%;">195,600,003</td><td align="right" style="width:12%;">142,373,319</td><td align="right" style="width:12%;">119,664,133</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        45
+                                    </td><td>
+                                        34000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;其他權益
+                                    </td><td align="right" style="width:12%;">148,209,597</td><td align="right" style="width:12%;">54,739,218</td><td align="right" style="width:12%;">-59,166,791</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        46
+                                    </td><td>
+                                        35000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;庫藏股票
+                                    </td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td><td align="right" style="width:12%;">0</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        47
+                                    </td><td>
+                                        36000
+                                    </td><td>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;非控制權益
+                                    </td><td align="right" style="width:12%;">13,600,997</td><td align="right" style="width:12%;">11,630,993</td><td align="right" style="width:12%;">9,389,182</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        48
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        權益總計
+                                    </td><td align="right" style="width:12%;">498,137,489</td><td align="right" style="width:12%;">349,147,407</td><td align="right" style="width:12%;">210,248,283</td>
+			</tr><tr class="tb3" align="left">
+				<td>
+                                        49
+                                    </td><td>
+                                        
+                                    </td><td>
+                                        負債及權益總計
+                                    </td><td align="right" style="width:12%;">5,317,443,245</td><td align="right" style="width:12%;">4,857,321,889</td><td align="right" style="width:12%;">4,385,527,661</td>
+			</tr>
+		</table>
+	</div>
+
+                        <div class="memo">
+                            <span id="ctl00_MainContent_lblMemo1" class="info2"><span class='brown'>※109年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                            <span id="ctl00_MainContent_lblMemo2" class="info2"><span class='brown'>※108年度備註：</span><pre title='年度備註'>本表係合併財務資訊。</pre></span>
+                            <span id="ctl00_MainContent_lblMemo3" class="info2"><span class='brown'>※107年度備註：</span><pre title='年度備註'>1.本表係合併財務資訊。
+2. 107年盈餘轉增資發行新股2,786,145千股，每股面額10元，計27,861,450千元。</pre></span>
+                            <span id="ctl00_MainContent_lblMemo4" class="info2"></span>
+                            <p>
+                                <br />
+                                <br />
+                                <span class="brown">※附註：</span><br />
+                                保險業財務報告編製係依據「保險業財務報告編製準則」第7條編製合併財務報告，若無子公司者則編製個別財務報告。
+                            </p>
+                        </div>
+                        <br />
+                        
+                    
+</div>
+
+
+                    
+                </div>
+            </td>
+        </tr>
+    </table>
+
+                           
+                    </div>
+                </div>
+                </div>
+
+                <div class="row text-center">
+                <img src="/assets/img/bg-city.png" width="100%" class="bg-city" alt="" />
+                </div>
+            </div>
+        </section>
+
+
+        <section class="link">
+            <div class="row text-center">
+                <div class="col-md-4 col-xs-6">
+                    <a href="openData.aspx">資料開放宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="Information.aspx">資訊安全政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="privacy.aspx">隱私權政策宣告</a>
+                </div>
+                <div class="col-md-4 col-xs-6">
+                    <a href="#" class="hide">無障礙聲明</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <p>
+                            金融監督管理委員會保險局 版權所有
+                            <br />
+                            220232 新北市板橋區縣民大道二段7號17樓
+                            <span>電話:(02)8968-0899</span> <span>傳真:(02)8969-1300</span><br />
+                            紐約辦事處：1 E.42 Street, 13F, New York, NY 10017, U.S.A. Tel:(1-212) 317-7326
+                            <br />
+                            倫敦辦事處：46-48 Grosvenor Gardens London SW1W 0EB,UK Tel:(44-20)7628-1501
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <p class="border">
+                            歡迎連結使用金融監督管理委員會網站資料。引用時，請註明資料來源，請確保資料之完整性， 不得任意增刪，亦不得作為商業使用。
+                        </p>
+                    </div>
+
+                    <div class="col-md-3 text-center">
+                        <a href="https://www.gov.tw/" target="_blank" title="我的e政府(另開視窗)"><img src="/assets/img/gov.png" alt="我的e政府" /></a>
+                        <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20230913102307" target="_blank" title="無障礙網站(另開視窗)"><img src="../assets/img/standard.jpg" alt="通過A檢測等級無障礙網頁檢測" /></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <!--最外層包裝  END-->
+    </form>
+
+
+
+         
+
+                
+
+
+
+
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="Scripts/bootstrap.min.js" ></script>
+    <script type="text/javascript" src="/assets/js/slick/slick/slick.js"></script>
+
+    <script src="/assets/js/main.js?v1.1"></script>
+</body>
+</html>
